@@ -59,8 +59,12 @@
     },
     "new_translated_entries": 168,
     "preserves_official_keys": true,
-    "runtime_tested": false,
+    "runtime_tested": true,
     "sha256": "b0d60af7d0d10aaa16095c79a76278803e7c807c6805bb72751eef1638550acd",
-    "zip_integrity": true
+    "zip_integrity": true,
+    "client_startup_passed": true,
+    "world_test_passed": true,
+    "bosnian_item_test_passed": true,
+    "publication_ready": false
   }
 }
