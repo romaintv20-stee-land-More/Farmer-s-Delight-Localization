@@ -1,0 +1,58 @@
+{
+  "1.18.2": {
+    "counts": {
+      "pending": 1038,
+      "retained": 22040
+    },
+    "jar": "fd-release-qa\\1.18.2\\farmersdelight-localization-0.1.0+1.18.2-forge.jar",
+    "locales": 100,
+    "runtime_tested": false,
+    "sha256": "d0ad9dac8be9bc60a8c374b1657401b1bc6b4620a58e7d9474be6c57f7500974",
+    "upstream": "1.18.2-1.2.3",
+    "english_identical_entries": 1141,
+    "different_from_english": 20899
+  },
+  "1.19.2": {
+    "counts": {
+      "pending": 1183,
+      "retained": 22573
+    },
+    "jar": "fd-release-qa\\1.19.2\\farmersdelight-localization-0.1.0+1.19.2-forge.jar",
+    "locales": 111,
+    "runtime_tested": false,
+    "sha256": "04babc4b9c53a416704ac2e7dc6c14607d871dc45e176dc9f7c8dbbc2310cdcc",
+    "upstream": "1.19.2-1.2.4",
+    "english_identical_entries": 1150,
+    "different_from_english": 21423
+  },
+  "1.20.1": {
+    "counts": {
+      "pending": 5287,
+      "retained": 40835
+    },
+    "jar": "fd-release-qa\\1.20.1\\farmersdelight-localization-0.1.0+1.20.1-forge.jar",
+    "locales": 122,
+    "runtime_tested": false,
+    "sha256": "7e56e495c05c8b81b51617607b513682645a2f9117004175f1b4407352a09fb3",
+    "upstream": "1.20.1-1.3.4",
+    "english_identical_entries": 2319,
+    "different_from_english": 38516
+  },
+  "1.21.1": {
+    "counts": {
+      "pending": 5941,
+      "retained": 45696
+    },
+    "jar": "fd-release-qa\\1.21.1\\farmersdelight-localization-0.1.0+1.21.1-neoforge.jar",
+    "locales": 119,
+    "runtime_tested": true,
+    "sha256": "9a5c955effc0205b57f5ba04ede6c57a684bee4b65bbee1ac62615ba3be99589",
+    "upstream": "1.21.1-1.3.4",
+    "english_identical_entries": 2616,
+    "different_from_english": 43080,
+    "client_startup_passed": true,
+    "bosnian_language_reload_passed": true,
+    "world_test_passed": false,
+    "publication_ready": false
+  }
+}
