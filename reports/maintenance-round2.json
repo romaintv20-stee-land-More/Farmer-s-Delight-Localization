@@ -1,0 +1,66 @@
+{
+  "1.18.2": {
+    "jar": "fd-release-qa-round2\\1.18.2\\farmersdelight-localization-0.1.0+1.18.2-forge.jar",
+    "locales": {
+      "bs_ba": 92,
+      "fil_ph": 1,
+      "fy_nl": 2,
+      "so_so": 1,
+      "tl_ph": 1
+    },
+    "new_translated_entries": 97,
+    "preserves_official_keys": true,
+    "runtime_tested": false,
+    "sha256": "5dea97451cfce17f63f4cb4a013930db8f3c9febb046f0aa308ea3faf48cd2f6",
+    "zip_integrity": true
+  },
+  "1.19.2": {
+    "jar": "fd-release-qa-round2\\1.19.2\\farmersdelight-localization-0.1.0+1.19.2-forge.jar",
+    "locales": {
+      "bs_ba": 95,
+      "fil_ph": 2,
+      "fy_nl": 3,
+      "lb_lu": 1,
+      "so_so": 2,
+      "tl_ph": 2
+    },
+    "new_translated_entries": 105,
+    "preserves_official_keys": true,
+    "runtime_tested": false,
+    "sha256": "575473c32c0207fcbc3f9c8c7cff2bed717b3c8e2261930f1d8adea0eb33df15",
+    "zip_integrity": true
+  },
+  "1.20.1": {
+    "jar": "fd-release-qa-round2\\1.20.1\\farmersdelight-localization-0.1.0+1.20.1-forge.jar",
+    "locales": {
+      "bs_ba": 131,
+      "fil_ph": 1,
+      "fy_nl": 2,
+      "ky_kg": 24,
+      "so_so": 1,
+      "tl_ph": 1
+    },
+    "new_translated_entries": 160,
+    "preserves_official_keys": true,
+    "runtime_tested": false,
+    "sha256": "a16141a5f5de8280a9fe93e23b7c56e2674861fa128de19bbb1a486023b57f68",
+    "zip_integrity": true
+  },
+  "1.21.1": {
+    "jar": "fd-release-qa-round2\\1.21.1\\farmersdelight-localization-0.1.0+1.21.1-neoforge.jar",
+    "locales": {
+      "bs_ba": 138,
+      "fil_ph": 1,
+      "fy_nl": 2,
+      "ky_kg": 24,
+      "lb_lu": 1,
+      "so_so": 1,
+      "tl_ph": 1
+    },
+    "new_translated_entries": 168,
+    "preserves_official_keys": true,
+    "runtime_tested": false,
+    "sha256": "b0d60af7d0d10aaa16095c79a76278803e7c807c6805bb72751eef1638550acd",
+    "zip_integrity": true
+  }
+}

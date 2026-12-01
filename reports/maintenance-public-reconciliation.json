@@ -52,7 +52,7 @@
     "different_from_english": 43080,
     "client_startup_passed": true,
     "bosnian_language_reload_passed": true,
-    "world_test_passed": false,
+    "world_test_passed": true,
     "publication_ready": false
   }
 }
