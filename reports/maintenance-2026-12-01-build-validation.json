@@ -1,0 +1,74 @@
+{
+  "1.15.2": {
+    "jar": "farmersdelight-localization-0.1.0+1.15.2-forge.jar",
+    "sha256": "562384c1a5c9a504de74c0c0d68ec3205985deddd75467d557a2b373f402ba56",
+    "structural_audit": "passed",
+    "runtime_tested": false
+  },
+  "1.16.1": {
+    "jar": "farmersdelight-localization-0.1.0+1.16.1-forge.jar",
+    "sha256": "b93dce2b82551f0536c883086a14de4cabab640bb60f67b60463f02190f7209e",
+    "structural_audit": "passed",
+    "runtime_tested": false
+  },
+  "1.16.3": {
+    "jar": "farmersdelight-localization-0.1.0+1.16.3-forge.jar",
+    "sha256": "e4fe31de611d04cbf15f7b051cd7a08b85e587b6080332b0aadabab0481ab7e9",
+    "structural_audit": "passed",
+    "runtime_tested": false
+  },
+  "1.16.5": {
+    "jar": "farmersdelight-localization-0.1.0+1.16.5-forge.jar",
+    "sha256": "012ddeb10c744d7eb38e5b4b173d6ae63435ed71dd208e1b4e6170ffd5740b75",
+    "structural_audit": "passed",
+    "runtime_tested": false
+  },
+  "1.17.1": {
+    "jar": "farmersdelight-localization-0.1.0+1.17.1-forge.jar",
+    "sha256": "e0ce1d7fb21831a00d8b6a9d2b496cf9588b337d6bbca2ca822f5acf931a5379",
+    "structural_audit": "passed",
+    "runtime_tested": false
+  },
+  "1.18.1": {
+    "jar": "farmersdelight-localization-0.1.0+1.18.1-forge.jar",
+    "sha256": "4c6e435b097e1c9e40f9cded4e73441ff8adc2424d8e3e4d2c8826fb3c713177",
+    "structural_audit": "passed",
+    "runtime_tested": false
+  },
+  "1.18.2": {
+    "jar": "farmersdelight-localization-0.1.0+1.18.2-forge.jar",
+    "sha256": "5997b40f15eaf9176f06c4054630f08a2f18d4815c3866418c395ecdc73b25c7",
+    "structural_audit": "passed",
+    "runtime_tested": false
+  },
+  "1.19.2": {
+    "jar": "farmersdelight-localization-0.1.0+1.19.2-forge.jar",
+    "sha256": "0940b1bda50e09e7ef67380efefe94ad2f6fef9079854ef244a1bc8316337cdd",
+    "structural_audit": "passed",
+    "runtime_tested": false
+  },
+  "1.20.1": {
+    "jar": "farmersdelight-localization-0.1.0+1.20.1-forge.jar",
+    "sha256": "b93177445301cf6995787300cb5cf5a228af3b6320bb3868ee22626aef8d6df1",
+    "structural_audit": "passed",
+    "runtime_tested": false
+  },
+  "1.20.4": {
+    "jar": "farmersdelight-localization-0.1.0+1.20.4-neoforge.jar",
+    "sha256": "5d8870d1b9e2839541b853c5a2b6b99a04196ea7037d75904ac11f2308a30d14",
+    "structural_audit": "passed",
+    "runtime_tested": false
+  },
+  "1.21.1": {
+    "jar": "farmersdelight-localization-0.1.0+1.21.1-neoforge.jar",
+    "sha256": "453705a4d3b355222a6d3d6421adb18b15376cebd5ba424187ce75c822503008",
+    "structural_audit": "passed",
+    "runtime_tested": false
+  },
+  "26.1.2": {
+    "jar": "farmersdelight-localization-0.1.0+26.1.2-neoforge.jar",
+    "sha256": "5a310a9e30ab80a5a65a293728f33e0de617a0da9bd33c03f7fef102e032e9b5",
+    "structural_audit": "passed",
+    "runtime_tested": false
+  }
+}
