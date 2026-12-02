@@ -1,0 +1,59 @@
+{
+  "1.18.2": {
+    "donor_types": {
+      "manual_draft": 80
+    },
+    "jar": "fd-release-qa-round3\\1.18.2\\farmersdelight-localization-0.1.0+1.18.2-forge.jar",
+    "new_translated_entries": 80,
+    "preserves_official_keys": true,
+    "publication_ready": false,
+    "runtime_tested": false,
+    "sha256": "ae6e718d6e73c25e7385c9ffa612062f82193caa704665bbc9a2240ce2b5f4bf",
+    "zip_integrity": true
+  },
+  "1.19.2": {
+    "donor_types": {
+      "manual_draft": 80
+    },
+    "jar": "fd-release-qa-round3\\1.19.2\\farmersdelight-localization-0.1.0+1.19.2-forge.jar",
+    "new_translated_entries": 80,
+    "preserves_official_keys": true,
+    "publication_ready": false,
+    "runtime_tested": false,
+    "sha256": "bdadea1dd3be3e087a94ce819ec42a2542f40905eaadc02fd5854802e009c08d",
+    "zip_integrity": true
+  },
+  "1.20.1": {
+    "donor_types": {
+      "manual_draft": 99
+    },
+    "jar": "fd-release-qa-round3\\1.20.1\\farmersdelight-localization-0.1.0+1.20.1-forge.jar",
+    "new_translated_entries": 99,
+    "preserves_official_keys": true,
+    "publication_ready": false,
+    "runtime_tested": false,
+    "sha256": "6c80f4bd20e158ae3439163ab4397455772f7118e24db945f4ad3ffaa98d6ee8",
+    "zip_integrity": true
+  },
+  "1.21.1": {
+    "donor_types": {
+      "manual_draft": 99
+    },
+    "jar": "fd-release-qa-round3\\1.21.1\\farmersdelight-localization-0.1.0+1.21.1-neoforge.jar",
+    "new_translated_entries": 99,
+    "preserves_official_keys": true,
+    "publication_ready": true,
+    "runtime_tested": true,
+    "sha256": "0a9d24dba3b7e67370d546140187339b0d425a0465142b139a6fe19e958d16b1",
+    "zip_integrity": true,
+    "client_startup_and_resource_load_passed": true,
+    "qa_scope": "exact final candidate; startup and resource loading only; previous round2 candidate passed world and item tests",
+    "tested_loader": "NeoForge 21.1.248",
+    "tested_java": 21,
+    "known_limitations": [
+      "Native linguistic review and untranslated specialist strings pending",
+      "Sound device unavailable in test environment",
+      "No visual verification of the new Frisian labels in this run"
+    ]
+  }
+}
