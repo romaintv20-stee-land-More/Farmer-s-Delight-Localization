@@ -1,0 +1,285 @@
+{
+  "1.15.2": {
+    "counts": {
+      "retained": 14994
+    },
+    "jar": "fd-release-qa-legacy\\1.15.2\\farmersdelight-localization-0.1.0+1.15.2-forge.jar",
+    "manual_added": 0,
+    "metadata_audit": {
+      "archive_valid": true,
+      "class_major": 52,
+      "java_target": 8,
+      "official_overlap": 0,
+      "pack_format": 5,
+      "pending_by_locale": {
+        "jbo_en": 144,
+        "qya_aa": 144,
+        "tlh_aa": 144
+      },
+      "required_dependency_metadata": true,
+      "runtime_tested": false,
+      "sha256": "c3a0586682ce10f2050c30aa06af6bf5182d9ad3ed8a5fe2bb9d63e6bc90ca6a"
+    },
+    "native_reviewed": false,
+    "publication_ready": false,
+    "remaining_non_specialist": 0,
+    "runtime_tested": false,
+    "sha256": "c3a0586682ce10f2050c30aa06af6bf5182d9ad3ed8a5fe2bb9d63e6bc90ca6a",
+    "specialist_pending": 432,
+    "status": "local candidate; runtime pending",
+    "upstream": {
+      "display": "Farmer's Delight 0.2.4b - 1.15.2",
+      "downloads": 290557,
+      "filesize": 984099,
+      "id": 3131231,
+      "name": "FarmersDelight-1.15.2-0.2.4b.jar",
+      "type": "release",
+      "uploaded_at": "2020-12-05T05:35:52.703Z",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/farmers-delight/files/3131231",
+      "version": "1.15.2",
+      "versions": [
+        "1.15.2",
+        "Forge"
+      ]
+    },
+    "upstream_sha256": "c0514cf3250fa16392a5b88cb43fbdd60e8e8c3c5222e2a46ebcf3e0cb2b16af"
+  },
+  "1.16.1": {
+    "counts": {
+      "retained": 16042
+    },
+    "jar": "fd-release-qa-legacy\\1.16.1\\farmersdelight-localization-0.1.0+1.16.1-forge.jar",
+    "manual_added": 0,
+    "metadata_audit": {
+      "archive_valid": true,
+      "class_major": 52,
+      "java_target": 8,
+      "official_overlap": 0,
+      "pack_format": 5,
+      "pending_by_locale": {
+        "jbo_en": 150,
+        "qya_aa": 150,
+        "tlh_aa": 150,
+        "tok": 32
+      },
+      "required_dependency_metadata": true,
+      "runtime_tested": false,
+      "sha256": "be7a410bec69a3da9458d605779afa774891e4822fbac350c52c2ba959b781eb"
+    },
+    "native_reviewed": false,
+    "publication_ready": false,
+    "remaining_non_specialist": 0,
+    "runtime_tested": false,
+    "sha256": "be7a410bec69a3da9458d605779afa774891e4822fbac350c52c2ba959b781eb",
+    "specialist_pending": 482,
+    "status": "local candidate; runtime pending",
+    "upstream": {
+      "display": "FarmersDelight-1.16.1-0.2.4b.jar",
+      "downloads": 11687,
+      "filesize": 1006936,
+      "id": 3131234,
+      "name": "FarmersDelight-1.16.1-0.2.4b.jar",
+      "type": "beta",
+      "uploaded_at": "2020-12-05T05:37:15.54Z",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/farmers-delight/files/3131234",
+      "version": "1.16.1",
+      "versions": [
+        "1.16.1",
+        "Forge"
+      ]
+    },
+    "upstream_sha256": "46d630704117a983bdefaa38ef26bcf5f70aedc504f560ec32b5a7b1e105bcce"
+  },
+  "1.16.3": {
+    "counts": {
+      "exact_donor": 547,
+      "retained": 20097
+    },
+    "jar": "fd-release-qa-legacy-final\\1.16.3\\farmersdelight-localization-0.1.0+1.16.3-forge.jar",
+    "manual_added": 81,
+    "metadata_audit": {
+      "archive_valid": true,
+      "class_major": 52,
+      "java_target": 8,
+      "official_overlap": 0,
+      "pack_format": 6,
+      "pending_by_locale": {
+        "jbo_en": 200,
+        "qya_aa": 200,
+        "tlh_aa": 200,
+        "tok": 37
+      },
+      "required_dependency_metadata": true,
+      "runtime_tested": false,
+      "sha256": "9850ca786781e2c4603387217377632e8fa272505acec2c8ace5a9296f1b8360"
+    },
+    "native_reviewed": false,
+    "publication_ready": false,
+    "remaining_non_specialist": 0,
+    "runtime_tested": false,
+    "sha256": "9850ca786781e2c4603387217377632e8fa272505acec2c8ace5a9296f1b8360",
+    "specialist_pending": 637,
+    "status": "local candidate; runtime pending",
+    "upstream": {
+      "display": "Farmer's Delight 0.4.1 - 1.16.3+",
+      "downloads": 844813,
+      "filesize": 1204195,
+      "id": 3272000,
+      "name": "FarmersDelight-1.16.3-0.4.1.jar",
+      "type": "beta",
+      "uploaded_at": "2021-04-11T02:49:15.337Z",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/farmers-delight/files/3272000",
+      "version": "1.16.3",
+      "versions": [
+        "1.16.3",
+        "1.16.5",
+        "Forge",
+        "1.16.4"
+      ]
+    },
+    "upstream_sha256": "5deca73ba731f31e40f18986ae7fc29f6c4470ddccecf3653225cdaa6616d999"
+  },
+  "1.16.5": {
+    "counts": {
+      "exact_donor": 11,
+      "retained": 22831
+    },
+    "jar": "fd-release-qa-legacy-final\\1.16.5\\farmersdelight-localization-0.1.0+1.16.5-forge.jar",
+    "manual_added": 4,
+    "metadata_audit": {
+      "archive_valid": true,
+      "class_major": 52,
+      "java_target": 8,
+      "official_overlap": 0,
+      "pack_format": 6,
+      "pending_by_locale": {
+        "jbo_en": 243,
+        "qya_aa": 243,
+        "tlh_aa": 243,
+        "tok": 16
+      },
+      "required_dependency_metadata": true,
+      "runtime_tested": false,
+      "sha256": "ccb1e608f24a64def2e05171e566d5b47625f8c2d108bb9b71db68080b0732c2"
+    },
+    "native_reviewed": false,
+    "publication_ready": true,
+    "remaining_non_specialist": 0,
+    "runtime_tested": true,
+    "sha256": "ccb1e608f24a64def2e05171e566d5b47625f8c2d108bb9b71db68080b0732c2",
+    "specialist_pending": 745,
+    "status": "release submitted; uploading",
+    "upstream": {
+      "display": " Farmer's Delight 0.6 - 1.16.5",
+      "downloads": 14783575,
+      "filesize": 2565217,
+      "id": 3765350,
+      "name": "FarmersDelight-1.16.5-0.6.0.jar",
+      "type": "release",
+      "uploaded_at": "2022-04-23T21:46:06.243Z",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/farmers-delight/files/3765350",
+      "version": "1.16.5",
+      "versions": [
+        "1.16.5",
+        "Forge"
+      ]
+    },
+    "upstream_sha256": "947ade8ed273318831fddffaebcb40f253759aa942d2d141d08aa8893888648d"
+  },
+  "1.17.1": {
+    "counts": {
+      "exact_donor": 4,
+      "retained": 21556
+    },
+    "jar": "fd-release-qa-legacy\\1.17.1\\farmersdelight-localization-0.1.0+1.17.1-forge.jar",
+    "manual_added": 0,
+    "metadata_audit": {
+      "archive_valid": true,
+      "class_major": 60,
+      "java_target": 16,
+      "official_overlap": 0,
+      "pack_format": 7,
+      "pending_by_locale": {
+        "jbo_en": 236,
+        "qya_aa": 236,
+        "tlh_aa": 236,
+        "tok": 27,
+        "zlm_arab": 236
+      },
+      "required_dependency_metadata": true,
+      "runtime_tested": false,
+      "sha256": "f5f28b51c5162160b0d1c611fac5fb2dfc2d72a5afd38a30fd2808cf900aa5bc"
+    },
+    "native_reviewed": false,
+    "publication_ready": false,
+    "remaining_non_specialist": 0,
+    "runtime_tested": false,
+    "sha256": "f5f28b51c5162160b0d1c611fac5fb2dfc2d72a5afd38a30fd2808cf900aa5bc",
+    "specialist_pending": 971,
+    "status": "local candidate; runtime pending",
+    "upstream": {
+      "display": "Farmer's Delight 1.0.2 - 1.17.1",
+      "downloads": 87338,
+      "filesize": 2531809,
+      "id": 3608552,
+      "name": "FarmersDelight-1.17.1-1.0.2.jar",
+      "type": "beta",
+      "uploaded_at": "2022-01-16T17:38:51.977Z",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/farmers-delight/files/3608552",
+      "version": "1.17.1",
+      "versions": [
+        "1.17.1",
+        "Forge"
+      ]
+    },
+    "upstream_sha256": "24a51466e78f5764ef26263861d5289a20eea60d77d700498a31467714b9e71a"
+  },
+  "1.18.1": {
+    "counts": {
+      "exact_donor": 4,
+      "retained": 21436
+    },
+    "jar": "fd-release-qa-legacy\\1.18.1\\farmersdelight-localization-0.1.0+1.18.1-forge.jar",
+    "manual_added": 0,
+    "metadata_audit": {
+      "archive_valid": true,
+      "class_major": 61,
+      "java_target": 17,
+      "official_overlap": 0,
+      "pack_format": 8,
+      "pending_by_locale": {
+        "jbo_en": 236,
+        "qya_aa": 236,
+        "tlh_aa": 236,
+        "tok": 27,
+        "zlm_arab": 236
+      },
+      "required_dependency_metadata": true,
+      "runtime_tested": false,
+      "sha256": "22450d28f4a0e623aa42a97ab1021cc9db4afa971b44e036d625d17dc82f67ae"
+    },
+    "native_reviewed": false,
+    "publication_ready": true,
+    "remaining_non_specialist": 0,
+    "runtime_tested": true,
+    "sha256": "22450d28f4a0e623aa42a97ab1021cc9db4afa971b44e036d625d17dc82f67ae",
+    "specialist_pending": 971,
+    "status": "release submitted; processing",
+    "upstream": {
+      "display": "Farmer's Delight 1.0.4 - 1.18.1",
+      "downloads": 181174,
+      "filesize": 2538947,
+      "id": 3739915,
+      "name": "FarmersDelight-1.18.1-1.0.4.jar",
+      "type": "release",
+      "uploaded_at": "2022-04-08T01:40:13.33Z",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/farmers-delight/files/3739915",
+      "version": "1.18.1",
+      "versions": [
+        "1.18.1",
+        "Forge"
+      ]
+    },
+    "upstream_sha256": "f52135391a474f74c25d3dff60809c0b9864ddf40925409161ec31bc17af1f5d"
+  }
+}

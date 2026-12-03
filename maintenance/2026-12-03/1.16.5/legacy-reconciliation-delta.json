@@ -1,0 +1,79 @@
+{
+  "base_sha256": "012ddeb10c744d7eb38e5b4b173d6ae63435ed71dd208e1b4e6170ffd5740b75",
+  "candidate_sha256": "ccb1e608f24a64def2e05171e566d5b47625f8c2d108bb9b71db68080b0732c2",
+  "changes": {
+    "cy_gb": {
+      "remove": [],
+      "set": {
+        "farmersdelight.jei.chance": "Siawns o %1$s%%"
+      }
+    },
+    "de_de": {
+      "remove": [],
+      "set": {
+        "death.attack.farmersdelight.stove": "%1$s wurde perfekt gegrillt",
+        "death.attack.farmersdelight.stove.player": "%1$s wurde von Küchenchef %2$s auf den Grill geworfen",
+        "farmersdelight.advancement.get_fd_seed": "Feldfrüchte aus der Wildnis",
+        "farmersdelight.advancement.get_fd_seed.desc": "Vier neue Pflanzen können über verscheinene Klimas gefunden werden... oder vielleicht in einer kiste irgendwo.",
+        "farmersdelight.advancement.hit_raider_with_rotten_tomato": "Buh! Pfui!",
+        "farmersdelight.advancement.hit_raider_with_rotten_tomato.desc": "Werfe eine Verdorbene Tomate auf eine dieser nervigen Räuber",
+        "farmersdelight.advancement.place_organic_compost": "Fortgeschrittene Kompostierung",
+        "farmersdelight.advancement.place_organic_compost.desc": "Plaziere ein wenig organischen Kompost. Es kompostiert besser wenn es mit Sonne, Wasser oder Pilzen in behrürung ist",
+        "farmersdelight.subtitles.rotten_tomato.hit": "Verdorbene Tomaten spritzt",
+        "farmersdelight.subtitles.rotten_tomato.throw": "Verdorbene Tomate fliegt",
+        "item.farmersdelight.rotten_tomato": "Verdorbene Tomate"
+      }
+    },
+    "en_gb": {
+      "remove": [
+        "block.farmersdelight.gray_canvas_sign",
+        "block.farmersdelight.light_gray_canvas_sign"
+      ],
+      "set": {}
+    },
+    "en_nz": {
+      "remove": [
+        "block.farmersdelight.gray_canvas_sign",
+        "block.farmersdelight.light_gray_canvas_sign",
+        "farmersdelight.advancement.root.desc",
+        "farmersdelight.jei.info.straw",
+        "item.farmersdelight.hot_cocoa"
+      ],
+      "set": {}
+    },
+    "gl_es": {
+      "remove": [],
+      "set": {
+        "farmersdelight.jei.chance": "%1$s%% de probabilidade"
+      }
+    },
+    "ig_ng": {
+      "remove": [],
+      "set": {
+        "farmersdelight.jei.chance": "Ohere %1$s%%"
+      }
+    },
+    "kw_gb": {
+      "remove": [],
+      "set": {
+        "farmersdelight.jei.chance": "Chons %1$s%%"
+      }
+    }
+  },
+  "upstream_file": {
+    "display": " Farmer's Delight 0.6 - 1.16.5",
+    "downloads": 14783575,
+    "filesize": 2565217,
+    "id": 3765350,
+    "name": "FarmersDelight-1.16.5-0.6.0.jar",
+    "type": "release",
+    "uploaded_at": "2022-04-23T21:46:06.243Z",
+    "url": "https://www.curseforge.com/minecraft/mc-mods/farmers-delight/files/3765350",
+    "version": "1.16.5",
+    "versions": [
+      "1.16.5",
+      "Forge"
+    ]
+  },
+  "upstream_sha256": "947ade8ed273318831fddffaebcb40f253759aa942d2d141d08aa8893888648d"
+}

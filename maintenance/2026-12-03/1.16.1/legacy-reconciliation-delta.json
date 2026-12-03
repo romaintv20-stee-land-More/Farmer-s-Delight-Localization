@@ -1,0 +1,29 @@
+{
+  "base_sha256": "b93dce2b82551f0536c883086a14de4cabab640bb60f67b60463f02190f7209e",
+  "candidate_sha256": "be7a410bec69a3da9458d605779afa774891e4822fbac350c52c2ba959b781eb",
+  "changes": {
+    "en_nz": {
+      "remove": [
+        "farmersdelight.advancement.root.desc",
+        "item.farmersdelight.hot_cocoa"
+      ],
+      "set": {}
+    }
+  },
+  "upstream_file": {
+    "display": "FarmersDelight-1.16.1-0.2.4b.jar",
+    "downloads": 11687,
+    "filesize": 1006936,
+    "id": 3131234,
+    "name": "FarmersDelight-1.16.1-0.2.4b.jar",
+    "type": "beta",
+    "uploaded_at": "2020-12-05T05:37:15.54Z",
+    "url": "https://www.curseforge.com/minecraft/mc-mods/farmers-delight/files/3131234",
+    "version": "1.16.1",
+    "versions": [
+      "1.16.1",
+      "Forge"
+    ]
+  },
+  "upstream_sha256": "46d630704117a983bdefaa38ef26bcf5f70aedc504f560ec32b5a7b1e105bcce"
+}

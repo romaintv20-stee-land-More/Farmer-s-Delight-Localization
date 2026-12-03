@@ -1,0 +1,63 @@
+{
+  "base_sha256": "4c6e435b097e1c9e40f9cded4e73441ff8adc2424d8e3e4d2c8826fb3c713177",
+  "candidate_sha256": "22450d28f4a0e623aa42a97ab1021cc9db4afa971b44e036d625d17dc82f67ae",
+  "changes": {
+    "cy_gb": {
+      "remove": [],
+      "set": {
+        "farmersdelight.jei.chance": "Siawns o %1$s%%"
+      }
+    },
+    "en_gb": {
+      "remove": [
+        "block.farmersdelight.gray_canvas_sign",
+        "block.farmersdelight.light_gray_canvas_sign"
+      ],
+      "set": {}
+    },
+    "en_nz": {
+      "remove": [
+        "block.farmersdelight.gray_canvas_sign",
+        "block.farmersdelight.light_gray_canvas_sign",
+        "farmersdelight.advancement.root.desc",
+        "farmersdelight.jei.info.straw",
+        "item.farmersdelight.hot_cocoa"
+      ],
+      "set": {}
+    },
+    "gl_es": {
+      "remove": [],
+      "set": {
+        "farmersdelight.jei.chance": "%1$s%% de probabilidade"
+      }
+    },
+    "ig_ng": {
+      "remove": [],
+      "set": {
+        "farmersdelight.jei.chance": "Ohere %1$s%%"
+      }
+    },
+    "kw_gb": {
+      "remove": [],
+      "set": {
+        "farmersdelight.jei.chance": "Chons %1$s%%"
+      }
+    }
+  },
+  "upstream_file": {
+    "display": "Farmer's Delight 1.0.4 - 1.18.1",
+    "downloads": 181174,
+    "filesize": 2538947,
+    "id": 3739915,
+    "name": "FarmersDelight-1.18.1-1.0.4.jar",
+    "type": "release",
+    "uploaded_at": "2022-04-08T01:40:13.33Z",
+    "url": "https://www.curseforge.com/minecraft/mc-mods/farmers-delight/files/3739915",
+    "version": "1.18.1",
+    "versions": [
+      "1.18.1",
+      "Forge"
+    ]
+  },
+  "upstream_sha256": "f52135391a474f74c25d3dff60809c0b9864ddf40925409161ec31bc17af1f5d"
+}

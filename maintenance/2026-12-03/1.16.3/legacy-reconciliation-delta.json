@@ -1,0 +1,1751 @@
+{
+  "base_sha256": "e4fe31de611d04cbf15f7b051cd7a08b85e587b6080332b0aadabab0481ab7e9",
+  "candidate_sha256": "9850ca786781e2c4603387217377632e8fa272505acec2c8ace5a9296f1b8360",
+  "changes": {
+    "af_za": {
+      "remove": [
+        "farmersdelight.subtitles.cooking_pot.boil",
+        "farmersdelight.subtitles.cutting_board.knife_cut",
+        "farmersdelight.subtitles.stove.crackle",
+        "farmersdelight.subtitles.tomato.pick"
+      ],
+      "set": {
+        "block.cooking_pot.boil": "Kookpot Kook",
+        "block.cooking_pot.boil.subtitles": "Kookpot kook",
+        "block.cutting_board.knife": "Mes gesny",
+        "block.cutting_board.knife.subtitles": "Mes snye",
+        "block.stove.crackle": "Stoof kraak",
+        "block.stove.crackle.subtitles": "Stoof kraak"
+      }
+    },
+    "ar_sa": {
+      "remove": [
+        "farmersdelight.subtitles.cooking_pot.boil",
+        "farmersdelight.subtitles.cutting_board.knife_cut",
+        "farmersdelight.subtitles.stove.crackle",
+        "farmersdelight.subtitles.tomato.pick"
+      ],
+      "set": {
+        "block.cooking_pot.boil": "وعاء الطبخ يغلي",
+        "block.cooking_pot.boil.subtitles": "وعاء الطبخ يغلي",
+        "block.cutting_board.knife": "قطع السكين",
+        "block.cutting_board.knife.subtitles": "قطع السكين",
+        "block.stove.crackle": "موقد فرقعة",
+        "block.stove.crackle.subtitles": "الموقد يتشقق"
+      }
+    },
+    "ast_es": {
+      "remove": [
+        "farmersdelight.subtitles.cooking_pot.boil",
+        "farmersdelight.subtitles.cutting_board.knife_cut",
+        "farmersdelight.subtitles.stove.crackle",
+        "farmersdelight.subtitles.tomato.pick"
+      ],
+      "set": {
+        "block.cooking_pot.boil": "Hervir la olla",
+        "block.cooking_pot.boil.subtitles": "La olla hierve",
+        "block.cutting_board.knife": "Corte con cuchillo",
+        "block.cutting_board.knife.subtitles": "cortes con cuchillo",
+        "block.stove.crackle": "Crujido de la estufa",
+        "block.stove.crackle.subtitles": "La estufa crepita"
+      }
+    },
+    "az_az": {
+      "remove": [
+        "farmersdelight.subtitles.cooking_pot.boil",
+        "farmersdelight.subtitles.cutting_board.knife_cut",
+        "farmersdelight.subtitles.stove.crackle",
+        "farmersdelight.subtitles.tomato.pick"
+      ],
+      "set": {
+        "block.cooking_pot.boil": "Pişirmə qazanı",
+        "block.cooking_pot.boil.subtitles": "Pişirmə qazanı qaynayır",
+        "block.cutting_board.knife": "Bıçaq Kəsmə",
+        "block.cutting_board.knife.subtitles": "Bıçaq kəsikləri",
+        "block.stove.crackle": "Soba Crackle",
+        "block.stove.crackle.subtitles": "Soba cırıltısı"
+      }
+    },
+    "ba_ru": {
+      "remove": [
+        "farmersdelight.subtitles.cooking_pot.boil",
+        "farmersdelight.subtitles.cutting_board.knife_cut",
+        "farmersdelight.subtitles.stove.crackle",
+        "farmersdelight.subtitles.tomato.pick"
+      ],
+      "set": {
+        "block.cooking_pot.boil": "Кулинарная кастрюля",
+        "block.cooking_pot.boil.subtitles": "Кастрюля кипит",
+        "block.cutting_board.knife": "ножевой разрез",
+        "block.cutting_board.knife.subtitles": "Ножевые порезы",
+        "block.stove.crackle": "Печной треск",
+        "block.stove.crackle.subtitles": "Печь потрескивает"
+      }
+    },
+    "bar": {
+      "remove": [
+        "farmersdelight.subtitles.cooking_pot.boil",
+        "farmersdelight.subtitles.cutting_board.knife_cut",
+        "farmersdelight.subtitles.stove.crackle",
+        "farmersdelight.subtitles.tomato.pick"
+      ],
+      "set": {
+        "block.cooking_pot.boil": "Kochtopf kochen",
+        "block.cooking_pot.boil.subtitles": "Kochtopf kocht",
+        "block.cutting_board.knife": "Messerschnitt",
+        "block.cutting_board.knife.subtitles": "Messerschnitte",
+        "block.stove.crackle": "Knistern im Ofen",
+        "block.stove.crackle.subtitles": "Der Herd knistert"
+      }
+    },
+    "be_by": {
+      "remove": [
+        "farmersdelight.subtitles.cooking_pot.boil",
+        "farmersdelight.subtitles.cutting_board.knife_cut",
+        "farmersdelight.subtitles.stove.crackle",
+        "farmersdelight.subtitles.tomato.pick"
+      ],
+      "set": {
+        "block.cooking_pot.boil": "Рыхтуем рондаль",
+        "block.cooking_pot.boil.subtitles": "Кацялок кіпіць",
+        "block.cutting_board.knife": "Рэз нажом",
+        "block.cutting_board.knife.subtitles": "Нож рэжа",
+        "block.stove.crackle": "Печны трэск",
+        "block.stove.crackle.subtitles": "Пліта патрэсквае"
+      }
+    },
+    "bg_bg": {
+      "remove": [
+        "farmersdelight.subtitles.cooking_pot.boil",
+        "farmersdelight.subtitles.cutting_board.knife_cut",
+        "farmersdelight.subtitles.stove.crackle",
+        "farmersdelight.subtitles.tomato.pick"
+      ],
+      "set": {
+        "block.cooking_pot.boil": "Тенджера за готвене Сварете",
+        "block.cooking_pot.boil.subtitles": "Тенджерата кипи",
+        "block.cutting_board.knife": "Рязане с нож",
+        "block.cutting_board.knife.subtitles": "Ножът реже",
+        "block.stove.crackle": "Пукане на печка",
+        "block.stove.crackle.subtitles": "Печката пука"
+      }
+    },
+    "br_fr": {
+      "remove": [
+        "farmersdelight.subtitles.cooking_pot.boil",
+        "farmersdelight.subtitles.cutting_board.knife_cut",
+        "farmersdelight.subtitles.stove.crackle",
+        "farmersdelight.subtitles.tomato.pick"
+      ],
+      "set": {
+        "block.cooking_pot.boil": "Poazhañ ar pod-poazhañ",
+        "block.cooking_pot.boil.subtitles": "Poazhañ ar pod-poazhañ",
+        "block.cutting_board.knife": "Troc'hañ gant ur gontell",
+        "block.cutting_board.knife.subtitles": "Troc'hadoù gant ur gontell",
+        "block.stove.crackle": "Krak ar fornigell",
+        "block.stove.crackle.subtitles": "Krakañ a ra ar fornigell"
+      }
+    },
+    "brb": {
+      "remove": [
+        "farmersdelight.subtitles.cooking_pot.boil",
+        "farmersdelight.subtitles.cutting_board.knife_cut",
+        "farmersdelight.subtitles.stove.crackle",
+        "farmersdelight.subtitles.tomato.pick"
+      ],
+      "set": {
+        "block.cooking_pot.boil": "Kookpot Kook",
+        "block.cooking_pot.boil.subtitles": "Kookpot kookt",
+        "block.cutting_board.knife": "Mes gesneden",
+        "block.cutting_board.knife.subtitles": "Mes snijdt",
+        "block.stove.crackle": "Kachel kraken",
+        "block.stove.crackle.subtitles": "Kachel kraakt"
+      }
+    },
+    "bs_ba": {
+      "remove": [
+        "farmersdelight.subtitles.cooking_pot.boil",
+        "farmersdelight.subtitles.cutting_board.knife_cut",
+        "farmersdelight.subtitles.stove.crackle",
+        "farmersdelight.subtitles.tomato.pick"
+      ],
+      "set": {
+        "block.cooking_pot.boil": "Lonac za kuhanje Boil",
+        "block.cooking_pot.boil.subtitles": "Lonac za kuhanje proključa",
+        "block.cutting_board.knife": "Rez nožem",
+        "block.cutting_board.knife.subtitles": "Reznice nožem",
+        "block.stove.crackle": "Pucketanje šporeta",
+        "block.stove.crackle.subtitles": "Peć pucketa"
+      }
+    },
+    "ca_es": {
+      "remove": [
+        "farmersdelight.subtitles.cooking_pot.boil",
+        "farmersdelight.subtitles.cutting_board.knife_cut",
+        "farmersdelight.subtitles.stove.crackle",
+        "farmersdelight.subtitles.tomato.pick"
+      ],
+      "set": {
+        "block.cooking_pot.boil": "Bullir olla",
+        "block.cooking_pot.boil.subtitles": "L'olla bull",
+        "block.cutting_board.knife": "Tall de ganivet",
+        "block.cutting_board.knife.subtitles": "El ganivet talla",
+        "block.stove.crackle": "Cruixent de l'estufa",
+        "block.stove.crackle.subtitles": "L'estufa crepita"
+      }
+    },
+    "cs_cz": {
+      "remove": [
+        "farmersdelight.subtitles.cooking_pot.boil",
+        "farmersdelight.subtitles.cutting_board.knife_cut",
+        "farmersdelight.subtitles.stove.crackle",
+        "farmersdelight.subtitles.tomato.pick"
+      ],
+      "set": {
+        "block.cooking_pot.boil": "Vaření hrnec vařit",
+        "block.cooking_pot.boil.subtitles": "Vaření hrnec vaří",
+        "block.cutting_board.knife": "Řez nožem",
+        "block.cutting_board.knife.subtitles": "Řezy nožem",
+        "block.stove.crackle": "Praskání sporáku",
+        "block.stove.crackle.subtitles": "Sporák praská"
+      }
+    },
+    "cy_gb": {
+      "remove": [
+        "farmersdelight.subtitles.cooking_pot.boil",
+        "farmersdelight.subtitles.cutting_board.knife_cut",
+        "farmersdelight.subtitles.stove.crackle",
+        "farmersdelight.subtitles.tomato.pick"
+      ],
+      "set": {
+        "block.cooking_pot.boil": "Berwi Pot Coginio",
+        "block.cooking_pot.boil.subtitles": "Pot Coginio yn berwi",
+        "block.cutting_board.knife": "Toriad Cyllell",
+        "block.cutting_board.knife.subtitles": "Toriadau cyllell",
+        "block.stove.crackle": "Stof Crackle",
+        "block.stove.crackle.subtitles": "Stof clecian"
+      }
+    },
+    "da_dk": {
+      "remove": [
+        "farmersdelight.subtitles.cooking_pot.boil",
+        "farmersdelight.subtitles.cutting_board.knife_cut",
+        "farmersdelight.subtitles.stove.crackle",
+        "farmersdelight.subtitles.tomato.pick"
+      ],
+      "set": {
+        "block.cooking_pot.boil": "Kogegryde Kog",
+        "block.cooking_pot.boil.subtitles": "Gryden koger",
+        "block.cutting_board.knife": "Knivskåret",
+        "block.cutting_board.knife.subtitles": "Knivskæringer",
+        "block.stove.crackle": "Komfur knitrende",
+        "block.stove.crackle.subtitles": "Komfuret knitrer"
+      }
+    },
+    "de_at": {
+      "remove": [
+        "farmersdelight.subtitles.cooking_pot.boil",
+        "farmersdelight.subtitles.cutting_board.knife_cut",
+        "farmersdelight.subtitles.stove.crackle",
+        "farmersdelight.subtitles.tomato.pick"
+      ],
+      "set": {
+        "block.cooking_pot.boil": "Kochtopf kochen",
+        "block.cooking_pot.boil.subtitles": "Kochtopf kocht",
+        "block.cutting_board.knife": "Messerschnitt",
+        "block.cutting_board.knife.subtitles": "Messerschnitte",
+        "block.stove.crackle": "Knistern im Ofen",
+        "block.stove.crackle.subtitles": "Der Herd knistert"
+      }
+    },
+    "de_ch": {
+      "remove": [
+        "farmersdelight.subtitles.cooking_pot.boil",
+        "farmersdelight.subtitles.cutting_board.knife_cut",
+        "farmersdelight.subtitles.stove.crackle",
+        "farmersdelight.subtitles.tomato.pick"
+      ],
+      "set": {
+        "block.cooking_pot.boil": "Kochtopf kochen",
+        "block.cooking_pot.boil.subtitles": "Kochtopf kocht",
+        "block.cutting_board.knife": "Messerschnitt",
+        "block.cutting_board.knife.subtitles": "Messerschnitte",
+        "block.stove.crackle": "Knistern im Ofen",
+        "block.stove.crackle.subtitles": "Der Herd knistert"
+      }
+    },
+    "de_de": {
+      "remove": [
+        "farmersdelight.subtitles.tomato.pick"
+      ],
+      "set": {}
+    },
+    "el_gr": {
+      "remove": [
+        "farmersdelight.subtitles.cooking_pot.boil",
+        "farmersdelight.subtitles.cutting_board.knife_cut",
+        "farmersdelight.subtitles.stove.crackle",
+        "farmersdelight.subtitles.tomato.pick"
+      ],
+      "set": {
+        "block.cooking_pot.boil": "Βράστε κατσαρόλα",
+        "block.cooking_pot.boil.subtitles": "Η κατσαρόλα βράζει",
+        "block.cutting_board.knife": "Κόψιμο μαχαιριού",
+        "block.cutting_board.knife.subtitles": "Κοψίματα μαχαιριού",
+        "block.stove.crackle": "Τροχόλι σόμπας",
+        "block.stove.crackle.subtitles": "Τραγουδίσματα της σόμπας"
+      }
+    },
+    "en_nz": {
+      "remove": [
+        "farmersdelight.advancement.root.desc",
+        "farmersdelight.jei.info.straw",
+        "item.farmersdelight.hot_cocoa"
+      ],
+      "set": {}
+    },
+    "en_ud": {
+      "remove": [
+        "farmersdelight.subtitles.cooking_pot.boil",
+        "farmersdelight.subtitles.cutting_board.knife_cut",
+        "farmersdelight.subtitles.stove.crackle",
+        "farmersdelight.subtitles.tomato.pick"
+      ],
+      "set": {
+        "block.cooking_pot.boil": "lᴉoᗺ ʇoԀ ƃuᴉʞooƆ",
+        "block.cooking_pot.boil.subtitles": "slᴉoq ʇoԀ ƃuᴉʞooƆ",
+        "block.cutting_board.knife": "ʇnƆ ǝɟᴉuꓘ",
+        "block.cutting_board.knife.subtitles": "sʇnɔ ǝɟᴉuꓘ",
+        "block.stove.crackle": "ǝlʞɔɐɹƆ ǝʌoʇS",
+        "block.stove.crackle.subtitles": "sǝlʞɔɐɹɔ ǝʌoʇS"
+      }
+    },
+    "eo_uy": {
+      "remove": [
+        "farmersdelight.subtitles.cooking_pot.boil",
+        "farmersdelight.subtitles.cutting_board.knife_cut",
+        "farmersdelight.subtitles.stove.crackle",
+        "farmersdelight.subtitles.tomato.pick"
+      ],
+      "set": {
+        "block.cooking_pot.boil": "Kuirpoto Bolilo",
+        "block.cooking_pot.boil.subtitles": "Kuirpoto bolas",
+        "block.cutting_board.knife": "Tranĉilo Tranĉita",
+        "block.cutting_board.knife.subtitles": "Tranĉiloj",
+        "block.stove.crackle": "Forno Kraketo",
+        "block.stove.crackle.subtitles": "Forno kraketas"
+      }
+    },
+    "es_ar": {
+      "remove": [
+        "farmersdelight.subtitles.cooking_pot.boil",
+        "farmersdelight.subtitles.cutting_board.knife_cut",
+        "farmersdelight.subtitles.stove.crackle",
+        "farmersdelight.subtitles.tomato.pick"
+      ],
+      "set": {
+        "block.cooking_pot.boil": "Hervir la olla",
+        "block.cooking_pot.boil.subtitles": "La olla hierve",
+        "block.cutting_board.knife": "Corte con cuchillo",
+        "block.cutting_board.knife.subtitles": "El cuchillo corta",
+        "block.stove.crackle": "Crujido de la estufa",
+        "block.stove.crackle.subtitles": "La estufa crepita"
+      }
+    },
+    "es_cl": {
+      "remove": [
+        "farmersdelight.subtitles.cooking_pot.boil",
+        "farmersdelight.subtitles.cutting_board.knife_cut",
+        "farmersdelight.subtitles.stove.crackle",
+        "farmersdelight.subtitles.tomato.pick"
+      ],
+      "set": {
+        "block.cooking_pot.boil": "Hervir la olla",
+        "block.cooking_pot.boil.subtitles": "La olla hierve",
+        "block.cutting_board.knife": "Corte con cuchillo",
+        "block.cutting_board.knife.subtitles": "El cuchillo corta",
+        "block.stove.crackle": "Crujido de la estufa",
+        "block.stove.crackle.subtitles": "La estufa crepita"
+      }
+    },
+    "es_ec": {
+      "remove": [
+        "farmersdelight.subtitles.cooking_pot.boil",
+        "farmersdelight.subtitles.cutting_board.knife_cut",
+        "farmersdelight.subtitles.stove.crackle",
+        "farmersdelight.subtitles.tomato.pick"
+      ],
+      "set": {
+        "block.cooking_pot.boil": "Hervir la olla",
+        "block.cooking_pot.boil.subtitles": "La olla hierve",
+        "block.cutting_board.knife": "Corte con cuchillo",
+        "block.cutting_board.knife.subtitles": "El cuchillo corta",
+        "block.stove.crackle": "Crujido de la estufa",
+        "block.stove.crackle.subtitles": "La estufa crepita"
+      }
+    },
+    "es_es": {
+      "remove": [
+        "farmersdelight.subtitles.tomato.pick"
+      ],
+      "set": {}
+    },
+    "es_mx": {
+      "remove": [
+        "farmersdelight.subtitles.cooking_pot.boil",
+        "farmersdelight.subtitles.cutting_board.knife_cut",
+        "farmersdelight.subtitles.stove.crackle",
+        "farmersdelight.subtitles.tomato.pick"
+      ],
+      "set": {
+        "block.cooking_pot.boil": "Hervir la olla",
+        "block.cooking_pot.boil.subtitles": "La olla hierve",
+        "block.cutting_board.knife": "Corte con cuchillo",
+        "block.cutting_board.knife.subtitles": "El cuchillo corta",
+        "block.stove.crackle": "Crujido de la estufa",
+        "block.stove.crackle.subtitles": "La estufa crepita"
+      }
+    },
+    "es_uy": {
+      "remove": [
+        "farmersdelight.subtitles.cooking_pot.boil",
+        "farmersdelight.subtitles.cutting_board.knife_cut",
+        "farmersdelight.subtitles.stove.crackle",
+        "farmersdelight.subtitles.tomato.pick"
+      ],
+      "set": {
+        "block.cooking_pot.boil": "Hervir la olla",
+        "block.cooking_pot.boil.subtitles": "La olla hierve",
+        "block.cutting_board.knife": "Corte con cuchillo",
+        "block.cutting_board.knife.subtitles": "El cuchillo corta",
+        "block.stove.crackle": "Crujido de la estufa",
+        "block.stove.crackle.subtitles": "La estufa crepita"
+      }
+    },
+    "es_ve": {
+      "remove": [
+        "farmersdelight.subtitles.cooking_pot.boil",
+        "farmersdelight.subtitles.cutting_board.knife_cut",
+        "farmersdelight.subtitles.stove.crackle",
+        "farmersdelight.subtitles.tomato.pick"
+      ],
+      "set": {
+        "block.cooking_pot.boil": "Hervir la olla",
+        "block.cooking_pot.boil.subtitles": "La olla hierve",
+        "block.cutting_board.knife": "Corte con cuchillo",
+        "block.cutting_board.knife.subtitles": "El cuchillo corta",
+        "block.stove.crackle": "Crujido de la estufa",
+        "block.stove.crackle.subtitles": "La estufa crepita"
+      }
+    },
+    "esan": {
+      "remove": [
+        "farmersdelight.subtitles.cooking_pot.boil",
+        "farmersdelight.subtitles.cutting_board.knife_cut",
+        "farmersdelight.subtitles.stove.crackle",
+        "farmersdelight.subtitles.tomato.pick"
+      ],
+      "set": {
+        "block.cooking_pot.boil": "Hervir la olla",
+        "block.cooking_pot.boil.subtitles": "La olla hierve",
+        "block.cutting_board.knife": "Corte con cuchillo",
+        "block.cutting_board.knife.subtitles": "cortes con cuchillo",
+        "block.stove.crackle": "Crujido de la estufa",
+        "block.stove.crackle.subtitles": "La estufa crepita"
+      }
+    },
+    "et_ee": {
+      "remove": [
+        "farmersdelight.subtitles.cooking_pot.boil",
+        "farmersdelight.subtitles.cutting_board.knife_cut",
+        "farmersdelight.subtitles.stove.crackle",
+        "farmersdelight.subtitles.tomato.pick"
+      ],
+      "set": {
+        "block.cooking_pot.boil": "Keedupott Keeda",
+        "block.cooking_pot.boil.subtitles": "Keedupott keeb",
+        "block.cutting_board.knife": "Nuga lõikamine",
+        "block.cutting_board.knife.subtitles": "Noa lõiked",
+        "block.stove.crackle": "Pliit Crackle",
+        "block.stove.crackle.subtitles": "Pliit praksub"
+      }
+    },
+    "eu_es": {
+      "remove": [
+        "farmersdelight.subtitles.cooking_pot.boil",
+        "farmersdelight.subtitles.cutting_board.knife_cut",
+        "farmersdelight.subtitles.stove.crackle",
+        "farmersdelight.subtitles.tomato.pick"
+      ],
+      "set": {
+        "block.cooking_pot.boil": "Sukaldaritza Eltzea Irakiten",
+        "block.cooking_pot.boil.subtitles": "Sukaldaritza irakinak",
+        "block.cutting_board.knife": "Labana Ebakia",
+        "block.cutting_board.knife.subtitles": "Labana mozketak",
+        "block.stove.crackle": "Sukaldearen krakak",
+        "block.stove.crackle.subtitles": "Sukaldeak kirrinka egiten du"
+      }
+    },
+    "fa_ir": {
+      "remove": [
+        "farmersdelight.subtitles.cooking_pot.boil",
+        "farmersdelight.subtitles.cutting_board.knife_cut",
+        "farmersdelight.subtitles.stove.crackle",
+        "farmersdelight.subtitles.tomato.pick"
+      ],
+      "set": {
+        "block.cooking_pot.boil": "قابلمه پخت",
+        "block.cooking_pot.boil.subtitles": "دیگ پخت و پز می جوشد",
+        "block.cutting_board.knife": "برش چاقو",
+        "block.cutting_board.knife.subtitles": "برش چاقو",
+        "block.stove.crackle": "ترق اجاق گاز",
+        "block.stove.crackle.subtitles": "کرک اجاق گاز"
+      }
+    },
+    "fi_fi": {
+      "remove": [
+        "farmersdelight.subtitles.tomato.pick"
+      ],
+      "set": {}
+    },
+    "fil_ph": {
+      "remove": [
+        "farmersdelight.subtitles.cooking_pot.boil",
+        "farmersdelight.subtitles.cutting_board.knife_cut",
+        "farmersdelight.subtitles.stove.crackle",
+        "farmersdelight.subtitles.tomato.pick"
+      ],
+      "set": {
+        "block.cooking_pot.boil": "Pakuluan ng Palayok sa Pagluluto",
+        "block.cooking_pot.boil.subtitles": "Kumukulo ang kaldero sa pagluluto",
+        "block.cutting_board.knife": "Pinutol ng Knife",
+        "block.cutting_board.knife.subtitles": "Mga hiwa ng kutsilyo",
+        "block.stove.crackle": "Kaluskos ng Kalan",
+        "block.stove.crackle.subtitles": "Kaluskos ng kalan"
+      }
+    },
+    "fo_fo": {
+      "remove": [
+        "farmersdelight.subtitles.cooking_pot.boil",
+        "farmersdelight.subtitles.cutting_board.knife_cut",
+        "farmersdelight.subtitles.stove.crackle",
+        "farmersdelight.subtitles.tomato.pick"
+      ],
+      "set": {
+        "block.cooking_pot.boil": "Kogegryde Kog",
+        "block.cooking_pot.boil.subtitles": "Cooking Pot koger",
+        "block.cutting_board.knife": "Knivskåret",
+        "block.cutting_board.knife.subtitles": "Knivskæringer",
+        "block.stove.crackle": "Komfur knitrende",
+        "block.stove.crackle.subtitles": "Komfuret knitrer"
+      }
+    },
+    "fr_ca": {
+      "remove": [
+        "farmersdelight.subtitles.cooking_pot.boil",
+        "farmersdelight.subtitles.cutting_board.knife_cut",
+        "farmersdelight.subtitles.stove.crackle",
+        "farmersdelight.subtitles.tomato.pick"
+      ],
+      "set": {
+        "block.cooking_pot.boil": "Faire bouillir la marmite",
+        "block.cooking_pot.boil.subtitles": "La marmite bout",
+        "block.cutting_board.knife": "Coupe au couteau",
+        "block.cutting_board.knife.subtitles": "Le couteau coupe",
+        "block.stove.crackle": "Crépitement du poêle",
+        "block.stove.crackle.subtitles": "Le poêle crépite"
+      }
+    },
+    "fr_fr": {
+      "remove": [
+        "farmersdelight.subtitles.tomato.pick"
+      ],
+      "set": {}
+    },
+    "fra_de": {
+      "remove": [
+        "farmersdelight.subtitles.cooking_pot.boil",
+        "farmersdelight.subtitles.cutting_board.knife_cut",
+        "farmersdelight.subtitles.stove.crackle",
+        "farmersdelight.subtitles.tomato.pick"
+      ],
+      "set": {
+        "block.cooking_pot.boil": "Kochtopf kochen",
+        "block.cooking_pot.boil.subtitles": "Kochtopf kocht",
+        "block.cutting_board.knife": "Messerschnitt",
+        "block.cutting_board.knife.subtitles": "Messerschnitte",
+        "block.stove.crackle": "Knistern im Ofen",
+        "block.stove.crackle.subtitles": "Der Herd knistert"
+      }
+    },
+    "fur_it": {
+      "remove": [
+        "farmersdelight.subtitles.cooking_pot.boil",
+        "farmersdelight.subtitles.cutting_board.knife_cut",
+        "farmersdelight.subtitles.stove.crackle",
+        "farmersdelight.subtitles.tomato.pick"
+      ],
+      "set": {
+        "block.cooking_pot.boil": "Bolî la pôle di cusine",
+        "block.cooking_pot.boil.subtitles": "La pôle di cusine e bolìs",
+        "block.cutting_board.knife": "Tajâ cuntun cuvîl",
+        "block.cutting_board.knife.subtitles": "Tais cuntun cuvîl",
+        "block.stove.crackle": "Crepâ il for",
+        "block.stove.crackle.subtitles": "Il for al crepe"
+      }
+    },
+    "fy_nl": {
+      "remove": [
+        "farmersdelight.subtitles.cooking_pot.boil",
+        "farmersdelight.subtitles.cutting_board.knife_cut",
+        "farmersdelight.subtitles.stove.crackle",
+        "farmersdelight.subtitles.tomato.pick"
+      ],
+      "set": {
+        "block.cooking_pot.boil": "Kookpot Boil",
+        "block.cooking_pot.boil.subtitles": "Kookpot siket",
+        "block.cutting_board.knife": "Messneed",
+        "block.cutting_board.knife.subtitles": "It mes snijt",
+        "block.stove.crackle": "Kachel Crackle",
+        "block.stove.crackle.subtitles": "Kachel knettert"
+      }
+    },
+    "ga_ie": {
+      "remove": [
+        "farmersdelight.subtitles.cooking_pot.boil",
+        "farmersdelight.subtitles.cutting_board.knife_cut",
+        "farmersdelight.subtitles.stove.crackle",
+        "farmersdelight.subtitles.tomato.pick"
+      ],
+      "set": {
+        "block.cooking_pot.boil": "Boil POT Cócaireachta",
+        "block.cooking_pot.boil.subtitles": "boils Pota Cócaireachta",
+        "block.cutting_board.knife": "Scian Gearr",
+        "block.cutting_board.knife.subtitles": "Ciorruithe scian",
+        "block.stove.crackle": "Crackle sorn",
+        "block.stove.crackle.subtitles": "Crackles sorn"
+      }
+    },
+    "gd_gb": {
+      "remove": [
+        "farmersdelight.subtitles.cooking_pot.boil",
+        "farmersdelight.subtitles.cutting_board.knife_cut",
+        "farmersdelight.subtitles.stove.crackle",
+        "farmersdelight.subtitles.tomato.pick"
+      ],
+      "set": {
+        "block.cooking_pot.boil": "Boil poit còcaireachd",
+        "block.cooking_pot.boil.subtitles": "Poit còcaireachd a’ goil",
+        "block.cutting_board.knife": "Gearradh Sgian",
+        "block.cutting_board.knife.subtitles": "Sgian a 'gearradh",
+        "block.stove.crackle": "Crackle stòbha",
+        "block.stove.crackle.subtitles": "Craicnean stòbha"
+      }
+    },
+    "gl_es": {
+      "remove": [
+        "farmersdelight.subtitles.cooking_pot.boil",
+        "farmersdelight.subtitles.cutting_board.knife_cut",
+        "farmersdelight.subtitles.stove.crackle",
+        "farmersdelight.subtitles.tomato.pick"
+      ],
+      "set": {
+        "block.cooking_pot.boil": "Cociña Ferva",
+        "block.cooking_pot.boil.subtitles": "Cociña ferve",
+        "block.cutting_board.knife": "Corte de coitelo",
+        "block.cutting_board.knife.subtitles": "Cortes de coitelo",
+        "block.stove.crackle": "Crepitar da cociña",
+        "block.stove.crackle.subtitles": "Os fogóns crepitan"
+      }
+    },
+    "gv_im": {
+      "remove": [
+        "farmersdelight.subtitles.cooking_pot.boil",
+        "farmersdelight.subtitles.cutting_board.knife_cut",
+        "farmersdelight.subtitles.stove.crackle",
+        "farmersdelight.subtitles.tomato.pick"
+      ],
+      "set": {
+        "block.cooking_pot.boil": "Boil POT Cócaireachta",
+        "block.cooking_pot.boil.subtitles": "boils Pota Cócaireachta",
+        "block.cutting_board.knife": "Scian Gearr",
+        "block.cutting_board.knife.subtitles": "Ciorruithe scian",
+        "block.stove.crackle": "Crackle sorn",
+        "block.stove.crackle.subtitles": "Crackles sorn"
+      }
+    },
+    "haw_us": {
+      "remove": [
+        "farmersdelight.subtitles.cooking_pot.boil",
+        "farmersdelight.subtitles.cutting_board.knife_cut",
+        "farmersdelight.subtitles.stove.crackle",
+        "farmersdelight.subtitles.tomato.pick"
+      ],
+      "set": {
+        "block.cooking_pot.boil": "Kuke ipu kuke",
+        "block.cooking_pot.boil.subtitles": "Puka ka ipu kuke",
+        "block.cutting_board.knife": "ʻOki pahi",
+        "block.cutting_board.knife.subtitles": "ʻoki pahi",
+        "block.stove.crackle": "ʻO ke kapuahi kapuahi",
+        "block.stove.crackle.subtitles": "Pahū kapuahi"
+      }
+    },
+    "he_il": {
+      "remove": [
+        "farmersdelight.subtitles.cooking_pot.boil",
+        "farmersdelight.subtitles.cutting_board.knife_cut",
+        "farmersdelight.subtitles.stove.crackle",
+        "farmersdelight.subtitles.tomato.pick"
+      ],
+      "set": {
+        "block.cooking_pot.boil": "סיר בישול להרתיח",
+        "block.cooking_pot.boil.subtitles": "סיר בישול רותח",
+        "block.cutting_board.knife": "חיתוך סכין",
+        "block.cutting_board.knife.subtitles": "חתכים בסכין",
+        "block.stove.crackle": "כיריים פצפוץ",
+        "block.stove.crackle.subtitles": "תנור מתפצפץ"
+      }
+    },
+    "hi_in": {
+      "remove": [
+        "farmersdelight.subtitles.cooking_pot.boil",
+        "farmersdelight.subtitles.cutting_board.knife_cut",
+        "farmersdelight.subtitles.stove.crackle",
+        "farmersdelight.subtitles.tomato.pick"
+      ],
+      "set": {
+        "block.cooking_pot.boil": "खाना पकाने का बर्तन उबालें",
+        "block.cooking_pot.boil.subtitles": "खाना पकाने का बर्तन उबल जाता है",
+        "block.cutting_board.knife": "चाकू से काटना",
+        "block.cutting_board.knife.subtitles": "चाकू से काटा",
+        "block.stove.crackle": "स्टोव क्रैकल",
+        "block.stove.crackle.subtitles": "चूल्हा चटक रहा है"
+      }
+    },
+    "hr_hr": {
+      "remove": [
+        "farmersdelight.subtitles.cooking_pot.boil",
+        "farmersdelight.subtitles.cutting_board.knife_cut",
+        "farmersdelight.subtitles.stove.crackle",
+        "farmersdelight.subtitles.tomato.pick"
+      ],
+      "set": {
+        "block.cooking_pot.boil": "Lonac za kuhanje Prokuhati",
+        "block.cooking_pot.boil.subtitles": "Lonac za kuhanje kuha",
+        "block.cutting_board.knife": "Rez nožem",
+        "block.cutting_board.knife.subtitles": "Posjekotine nožem",
+        "block.stove.crackle": "Pucketanje štednjaka",
+        "block.stove.crackle.subtitles": "Šporet pucketa"
+      }
+    },
+    "hu_hu": {
+      "remove": [
+        "farmersdelight.subtitles.cooking_pot.boil",
+        "farmersdelight.subtitles.cutting_board.knife_cut",
+        "farmersdelight.subtitles.stove.crackle",
+        "farmersdelight.subtitles.tomato.pick"
+      ],
+      "set": {
+        "block.cooking_pot.boil": "Főzőedény Forraljuk",
+        "block.cooking_pot.boil.subtitles": "A főzőedény forr",
+        "block.cutting_board.knife": "Késsel vágott",
+        "block.cutting_board.knife.subtitles": "A kés vág",
+        "block.stove.crackle": "Tűzhely Crackle",
+        "block.stove.crackle.subtitles": "A tűzhely pattog"
+      }
+    },
+    "hy_am": {
+      "remove": [
+        "farmersdelight.subtitles.cooking_pot.boil",
+        "farmersdelight.subtitles.cutting_board.knife_cut",
+        "farmersdelight.subtitles.stove.crackle",
+        "farmersdelight.subtitles.tomato.pick"
+      ],
+      "set": {
+        "block.cooking_pot.boil": "Cooking Pot Եփել",
+        "block.cooking_pot.boil.subtitles": "Խոհարարական կաթսա եռում է",
+        "block.cutting_board.knife": "Դանակի կտրում",
+        "block.cutting_board.knife.subtitles": "Դանակի կտրվածքներ",
+        "block.stove.crackle": "Վառարան Crackle",
+        "block.stove.crackle.subtitles": "Վառարանը ճռճռում է"
+      }
+    },
+    "id_id": {
+      "remove": [
+        "farmersdelight.subtitles.cooking_pot.boil",
+        "farmersdelight.subtitles.cutting_board.knife_cut",
+        "farmersdelight.subtitles.stove.crackle",
+        "farmersdelight.subtitles.tomato.pick"
+      ],
+      "set": {
+        "block.cooking_pot.boil": "Rebus Panci Masak",
+        "block.cooking_pot.boil.subtitles": "Panci mendidih",
+        "block.cutting_board.knife": "Potong Pisau",
+        "block.cutting_board.knife.subtitles": "Pisau memotong",
+        "block.stove.crackle": "Kompor Kresek",
+        "block.stove.crackle.subtitles": "Kompor berderak"
+      }
+    },
+    "ig_ng": {
+      "remove": [
+        "farmersdelight.subtitles.cooking_pot.boil",
+        "farmersdelight.subtitles.cutting_board.knife_cut",
+        "farmersdelight.subtitles.stove.crackle",
+        "farmersdelight.subtitles.tomato.pick"
+      ],
+      "set": {
+        "block.cooking_pot.boil": "Obụpde ite esi nri",
+        "block.cooking_pot.boil.subtitles": "ite esi esi esi",
+        "block.cutting_board.knife": "Ịkpụ mma",
+        "block.cutting_board.knife.subtitles": "Mma mbe",
+        "block.stove.crackle": "Igwe ọkụ ọkụ",
+        "block.stove.crackle.subtitles": "Igwe ọkụ ọkụ"
+      }
+    },
+    "io_en": {
+      "remove": [
+        "farmersdelight.subtitles.cooking_pot.boil",
+        "farmersdelight.subtitles.cutting_board.knife_cut",
+        "farmersdelight.subtitles.stove.crackle",
+        "farmersdelight.subtitles.tomato.pick"
+      ],
+      "set": {
+        "block.cooking_pot.boil": "Kuirpoto Bolilo",
+        "block.cooking_pot.boil.subtitles": "Kuirpoto bolas",
+        "block.cutting_board.knife": "Tranĉilo Tranĉita",
+        "block.cutting_board.knife.subtitles": "Tranĉiloj",
+        "block.stove.crackle": "Forno Kraketo",
+        "block.stove.crackle.subtitles": "Forno kraketas"
+      }
+    },
+    "is_is": {
+      "remove": [
+        "farmersdelight.subtitles.cooking_pot.boil",
+        "farmersdelight.subtitles.cutting_board.knife_cut",
+        "farmersdelight.subtitles.stove.crackle",
+        "farmersdelight.subtitles.tomato.pick"
+      ],
+      "set": {
+        "block.cooking_pot.boil": "Eldunarpottur Sjóðið",
+        "block.cooking_pot.boil.subtitles": "Eldunarpotturinn sýður",
+        "block.cutting_board.knife": "Hnífur skorinn",
+        "block.cutting_board.knife.subtitles": "Hnífsskurður",
+        "block.stove.crackle": "Brakandi eldavél",
+        "block.stove.crackle.subtitles": "Eldavélin klikkar"
+      }
+    },
+    "isv": {
+      "remove": [
+        "farmersdelight.subtitles.cooking_pot.boil",
+        "farmersdelight.subtitles.cutting_board.knife_cut",
+        "farmersdelight.subtitles.stove.crackle",
+        "farmersdelight.subtitles.tomato.pick"
+      ],
+      "set": {
+        "block.cooking_pot.boil": "Кулинарная кастрюля",
+        "block.cooking_pot.boil.subtitles": "Кастрюля кипит",
+        "block.cutting_board.knife": "ножевой разрез",
+        "block.cutting_board.knife.subtitles": "Ножевые порезы",
+        "block.stove.crackle": "Печной треск",
+        "block.stove.crackle.subtitles": "Печь потрескивает"
+      }
+    },
+    "it_it": {
+      "remove": [
+        "farmersdelight.subtitles.cooking_pot.boil",
+        "farmersdelight.subtitles.cutting_board.knife_cut",
+        "farmersdelight.subtitles.stove.crackle",
+        "farmersdelight.subtitles.tomato.pick"
+      ],
+      "set": {
+        "block.cooking_pot.boil": "Bollire la pentola",
+        "block.cooking_pot.boil.subtitles": "La pentola bolle",
+        "block.cutting_board.knife": "Taglio a coltello",
+        "block.cutting_board.knife.subtitles": "Il coltello taglia",
+        "block.stove.crackle": "Crepitio della stufa",
+        "block.stove.crackle.subtitles": "La stufa crepita"
+      }
+    },
+    "ja_jp": {
+      "remove": [
+        "farmersdelight.subtitles.tomato.pick"
+      ],
+      "set": {}
+    },
+    "ka_ge": {
+      "remove": [
+        "farmersdelight.subtitles.cooking_pot.boil",
+        "farmersdelight.subtitles.cutting_board.knife_cut",
+        "farmersdelight.subtitles.stove.crackle",
+        "farmersdelight.subtitles.tomato.pick"
+      ],
+      "set": {
+        "block.cooking_pot.boil": "სამზარეულო ქვაბი Boil",
+        "block.cooking_pot.boil.subtitles": "სამზარეულო ქვაბი ადუღდება",
+        "block.cutting_board.knife": "დანით დაჭრილი",
+        "block.cutting_board.knife.subtitles": "დანა ჭრის",
+        "block.stove.crackle": "ღუმელი ხრაშუნა",
+        "block.stove.crackle.subtitles": "ღუმელი ხრაშუნებს"
+      }
+    },
+    "kk_kz": {
+      "remove": [
+        "farmersdelight.subtitles.cooking_pot.boil",
+        "farmersdelight.subtitles.cutting_board.knife_cut",
+        "farmersdelight.subtitles.stove.crackle",
+        "farmersdelight.subtitles.tomato.pick"
+      ],
+      "set": {
+        "block.cooking_pot.boil": "Пісіруге арналған қазан қайнатыңыз",
+        "block.cooking_pot.boil.subtitles": "Қазан қайнап жатыр",
+        "block.cutting_board.knife": "Пышақ кесу",
+        "block.cutting_board.knife.subtitles": "Пышақ кесіп жатыр",
+        "block.stove.crackle": "Пештің жарқылы",
+        "block.stove.crackle.subtitles": "Пеш сықырлайды"
+      }
+    },
+    "kn_in": {
+      "remove": [
+        "farmersdelight.subtitles.cooking_pot.boil",
+        "farmersdelight.subtitles.cutting_board.knife_cut",
+        "farmersdelight.subtitles.stove.crackle",
+        "farmersdelight.subtitles.tomato.pick"
+      ],
+      "set": {
+        "block.cooking_pot.boil": "ಅಡುಗೆ ಮಡಕೆ ಕುದಿಯುತ್ತವೆ",
+        "block.cooking_pot.boil.subtitles": "ಅಡುಗೆ ಮಡಕೆ ಕುದಿಯುತ್ತದೆ",
+        "block.cutting_board.knife": "ನೈಫ್ ಕಟ್",
+        "block.cutting_board.knife.subtitles": "ಚಾಕು ಕಡಿತ",
+        "block.stove.crackle": "ಸ್ಟೌವ್ ಕ್ರ್ಯಾಕಲ್",
+        "block.stove.crackle.subtitles": "ಸ್ಟವ್ ಕ್ರ್ಯಾಕ್ಲ್ಸ್"
+      }
+    },
+    "ko_kr": {
+      "remove": [
+        "farmersdelight.subtitles.tomato.pick"
+      ],
+      "set": {}
+    },
+    "ksh": {
+      "remove": [
+        "farmersdelight.subtitles.cooking_pot.boil",
+        "farmersdelight.subtitles.cutting_board.knife_cut",
+        "farmersdelight.subtitles.stove.crackle",
+        "farmersdelight.subtitles.tomato.pick"
+      ],
+      "set": {
+        "block.cooking_pot.boil": "Kochtopf kochen",
+        "block.cooking_pot.boil.subtitles": "Kochtopf kocht",
+        "block.cutting_board.knife": "Messerschnitt",
+        "block.cutting_board.knife.subtitles": "Messerschnitte",
+        "block.stove.crackle": "Knistern im Ofen",
+        "block.stove.crackle.subtitles": "Der Herd knistert"
+      }
+    },
+    "kw_gb": {
+      "remove": [
+        "farmersdelight.subtitles.cooking_pot.boil",
+        "farmersdelight.subtitles.cutting_board.knife_cut",
+        "farmersdelight.subtitles.stove.crackle",
+        "farmersdelight.subtitles.tomato.pick"
+      ],
+      "set": {
+        "block.cooking_pot.boil": "Berwi Pot Coginio",
+        "block.cooking_pot.boil.subtitles": "Pot Coginio yn berwi",
+        "block.cutting_board.knife": "Toriad Cyllell",
+        "block.cutting_board.knife.subtitles": "Toriadau cyllell",
+        "block.stove.crackle": "Stof Crackle",
+        "block.stove.crackle.subtitles": "Stof clecian"
+      }
+    },
+    "la_la": {
+      "remove": [
+        "farmersdelight.subtitles.cooking_pot.boil",
+        "farmersdelight.subtitles.cutting_board.knife_cut",
+        "farmersdelight.subtitles.stove.crackle",
+        "farmersdelight.subtitles.tomato.pick"
+      ],
+      "set": {
+        "block.cooking_pot.boil": "Coquere ollam Boil",
+        "block.cooking_pot.boil.subtitles": "Coquere olla ulceribus",
+        "block.cutting_board.knife": "Cultrum Cut",
+        "block.cutting_board.knife.subtitles": "ferrum secat",
+        "block.stove.crackle": "Caminus Crackle",
+        "block.stove.crackle.subtitles": "Caminus Crackles"
+      }
+    },
+    "lb_lu": {
+      "remove": [
+        "farmersdelight.subtitles.cooking_pot.boil",
+        "farmersdelight.subtitles.cutting_board.knife_cut",
+        "farmersdelight.subtitles.stove.crackle",
+        "farmersdelight.subtitles.tomato.pick"
+      ],
+      "set": {
+        "block.cooking_pot.boil": "Kachen Pot Kachen",
+        "block.cooking_pot.boil.subtitles": "Kachen Pot kacht",
+        "block.cutting_board.knife": "Messer geschnidden",
+        "block.cutting_board.knife.subtitles": "Messer Schnëtt",
+        "block.stove.crackle": "Uewen Crackle",
+        "block.stove.crackle.subtitles": "Uewen crackles"
+      }
+    },
+    "li_li": {
+      "remove": [
+        "farmersdelight.subtitles.cooking_pot.boil",
+        "farmersdelight.subtitles.cutting_board.knife_cut",
+        "farmersdelight.subtitles.stove.crackle",
+        "farmersdelight.subtitles.tomato.pick"
+      ],
+      "set": {
+        "block.cooking_pot.boil": "Kookpot Kook",
+        "block.cooking_pot.boil.subtitles": "Kookpot kookt",
+        "block.cutting_board.knife": "Mes gesneden",
+        "block.cutting_board.knife.subtitles": "Mes snijdt",
+        "block.stove.crackle": "Kachel kraken",
+        "block.stove.crackle.subtitles": "Kachel kraakt"
+      }
+    },
+    "lmo": {
+      "remove": [
+        "farmersdelight.subtitles.cooking_pot.boil",
+        "farmersdelight.subtitles.cutting_board.knife_cut",
+        "farmersdelight.subtitles.stove.crackle",
+        "farmersdelight.subtitles.tomato.pick"
+      ],
+      "set": {
+        "block.cooking_pot.boil": "Bollire la pentola",
+        "block.cooking_pot.boil.subtitles": "La pentola bolle",
+        "block.cutting_board.knife": "Taglio a coltello",
+        "block.cutting_board.knife.subtitles": "Tagli di coltello",
+        "block.stove.crackle": "Crepitio della stufa",
+        "block.stove.crackle.subtitles": "La stufa crepita"
+      }
+    },
+    "lol_us": {
+      "remove": [
+        "farmersdelight.subtitles.cooking_pot.boil",
+        "farmersdelight.subtitles.cutting_board.knife_cut",
+        "farmersdelight.subtitles.stove.crackle",
+        "farmersdelight.subtitles.tomato.pick"
+      ],
+      "set": {
+        "block.cooking_pot.boil": "Cookin Pot Boil",
+        "block.cooking_pot.boil.subtitles": "Cookin Pot boils",
+        "block.cutting_board.knife": "Lol, Knife Cut",
+        "block.cutting_board.knife.subtitles": "Lol, Knife cuts",
+        "block.stove.crackle": "Lol, Stove Crackle",
+        "block.stove.crackle.subtitles": "Lol, Stove crackles"
+      }
+    },
+    "lt_lt": {
+      "remove": [
+        "farmersdelight.subtitles.cooking_pot.boil",
+        "farmersdelight.subtitles.cutting_board.knife_cut",
+        "farmersdelight.subtitles.stove.crackle",
+        "farmersdelight.subtitles.tomato.pick"
+      ],
+      "set": {
+        "block.cooking_pot.boil": "Virimo puodas Virimas",
+        "block.cooking_pot.boil.subtitles": "Virimo puodas užverda",
+        "block.cutting_board.knife": "Pjaustymas peiliu",
+        "block.cutting_board.knife.subtitles": "Pjūviai peiliu",
+        "block.stove.crackle": "Krosnelės traškėjimas",
+        "block.stove.crackle.subtitles": "Krosnelė traška"
+      }
+    },
+    "lv_lv": {
+      "remove": [
+        "farmersdelight.subtitles.cooking_pot.boil",
+        "farmersdelight.subtitles.cutting_board.knife_cut",
+        "farmersdelight.subtitles.stove.crackle",
+        "farmersdelight.subtitles.tomato.pick"
+      ],
+      "set": {
+        "block.cooking_pot.boil": "Gatavošanas katls Vāra",
+        "block.cooking_pot.boil.subtitles": "Gatavošanas katls vārās",
+        "block.cutting_board.knife": "Naža griezums",
+        "block.cutting_board.knife.subtitles": "Naža griezumi",
+        "block.stove.crackle": "Plīts krakšķis",
+        "block.stove.crackle.subtitles": "Plīts sprakšķ"
+      }
+    },
+    "lzh": {
+      "remove": [
+        "farmersdelight.subtitles.cooking_pot.boil",
+        "farmersdelight.subtitles.cutting_board.knife_cut",
+        "farmersdelight.subtitles.stove.crackle",
+        "farmersdelight.subtitles.tomato.pick"
+      ],
+      "set": {
+        "block.cooking_pot.boil": "煮锅煮沸",
+        "block.cooking_pot.boil.subtitles": "鍋沸",
+        "block.cutting_board.knife": "刀切",
+        "block.cutting_board.knife.subtitles": "刀切",
+        "block.stove.crackle": "炉子爆裂声",
+        "block.stove.crackle.subtitles": "爐火劈啪"
+      }
+    },
+    "mi_nz": {
+      "remove": [
+        "farmersdelight.subtitles.cooking_pot.boil",
+        "farmersdelight.subtitles.cutting_board.knife_cut",
+        "farmersdelight.subtitles.stove.crackle",
+        "farmersdelight.subtitles.tomato.pick"
+      ],
+      "set": {
+        "block.cooking_pot.boil": "Te Kohua Kohua",
+        "block.cooking_pot.boil.subtitles": "Kohua kohua",
+        "block.cutting_board.knife": "Tapahi Naihi",
+        "block.cutting_board.knife.subtitles": "He tapahi maripi",
+        "block.stove.crackle": "Ngangau umu",
+        "block.stove.crackle.subtitles": "Ngatata o te umu"
+      }
+    },
+    "mk_mk": {
+      "remove": [
+        "farmersdelight.subtitles.cooking_pot.boil",
+        "farmersdelight.subtitles.cutting_board.knife_cut",
+        "farmersdelight.subtitles.stove.crackle",
+        "farmersdelight.subtitles.tomato.pick"
+      ],
+      "set": {
+        "block.cooking_pot.boil": "Се вари тенџерето за готвење",
+        "block.cooking_pot.boil.subtitles": "Тенџерето за готвење врие",
+        "block.cutting_board.knife": "Сече со нож",
+        "block.cutting_board.knife.subtitles": "Сечи со нож",
+        "block.stove.crackle": "Шпорет Крцкање",
+        "block.stove.crackle.subtitles": "Шпоретот крцка"
+      }
+    },
+    "mn_mn": {
+      "remove": [
+        "farmersdelight.subtitles.cooking_pot.boil",
+        "farmersdelight.subtitles.cutting_board.knife_cut",
+        "farmersdelight.subtitles.stove.crackle",
+        "farmersdelight.subtitles.tomato.pick"
+      ],
+      "set": {
+        "block.cooking_pot.boil": "Хоол хийх тогоо буцалгана",
+        "block.cooking_pot.boil.subtitles": "Хоол хийх тогоо буцалгана",
+        "block.cutting_board.knife": "Хутга зүсэх",
+        "block.cutting_board.knife.subtitles": "Хутга зүсэлт",
+        "block.stove.crackle": "Зуухны хагархай",
+        "block.stove.crackle.subtitles": "Зуух шажигнана"
+      }
+    },
+    "ms_my": {
+      "remove": [
+        "farmersdelight.subtitles.cooking_pot.boil",
+        "farmersdelight.subtitles.cutting_board.knife_cut",
+        "farmersdelight.subtitles.stove.crackle",
+        "farmersdelight.subtitles.tomato.pick"
+      ],
+      "set": {
+        "block.cooking_pot.boil": "Periuk Memasak mendidih",
+        "block.cooking_pot.boil.subtitles": "Periuk masak mendidih",
+        "block.cutting_board.knife": "Potong Pisau",
+        "block.cutting_board.knife.subtitles": "Keratan pisau",
+        "block.stove.crackle": "Kerak Dapur",
+        "block.stove.crackle.subtitles": "Kerisik dapur"
+      }
+    },
+    "mt_mt": {
+      "remove": [
+        "farmersdelight.subtitles.cooking_pot.boil",
+        "farmersdelight.subtitles.cutting_board.knife_cut",
+        "farmersdelight.subtitles.stove.crackle",
+        "farmersdelight.subtitles.tomato.pick"
+      ],
+      "set": {
+        "block.cooking_pot.boil": "Tisjir Pot Għalli",
+        "block.cooking_pot.boil.subtitles": "Tisjir Pot tagħli",
+        "block.cutting_board.knife": "Qatgħa tas-Sikkina",
+        "block.cutting_board.knife.subtitles": "Qatgħat tas-sikkina",
+        "block.stove.crackle": "Tfaqqigħ tal-forn",
+        "block.stove.crackle.subtitles": "Stufi crackles"
+      }
+    },
+    "nds_de": {
+      "remove": [
+        "farmersdelight.subtitles.cooking_pot.boil",
+        "farmersdelight.subtitles.cutting_board.knife_cut",
+        "farmersdelight.subtitles.stove.crackle",
+        "farmersdelight.subtitles.tomato.pick"
+      ],
+      "set": {
+        "block.cooking_pot.boil": "Kochtopf kochen",
+        "block.cooking_pot.boil.subtitles": "Kochtopf kocht",
+        "block.cutting_board.knife": "Messerschnitt",
+        "block.cutting_board.knife.subtitles": "Messerschnitte",
+        "block.stove.crackle": "Knistern im Ofen",
+        "block.stove.crackle.subtitles": "Der Herd knistert"
+      }
+    },
+    "nl_be": {
+      "remove": [
+        "farmersdelight.subtitles.cooking_pot.boil",
+        "farmersdelight.subtitles.cutting_board.knife_cut",
+        "farmersdelight.subtitles.stove.crackle",
+        "farmersdelight.subtitles.tomato.pick"
+      ],
+      "set": {
+        "block.cooking_pot.boil": "Kookpot Kook",
+        "block.cooking_pot.boil.subtitles": "De kookpot borrelt",
+        "block.cutting_board.knife": "Mes gesneden",
+        "block.cutting_board.knife.subtitles": "Het mes snijdt",
+        "block.stove.crackle": "Kachel kraken",
+        "block.stove.crackle.subtitles": "Het fornuis knettert"
+      }
+    },
+    "nl_nl": {
+      "remove": [
+        "farmersdelight.subtitles.cooking_pot.boil",
+        "farmersdelight.subtitles.cutting_board.knife_cut",
+        "farmersdelight.subtitles.stove.crackle",
+        "farmersdelight.subtitles.tomato.pick"
+      ],
+      "set": {
+        "block.cooking_pot.boil": "Kookpot Kook",
+        "block.cooking_pot.boil.subtitles": "De kookpot borrelt",
+        "block.cutting_board.knife": "Mes gesneden",
+        "block.cutting_board.knife.subtitles": "Het mes snijdt",
+        "block.stove.crackle": "Kachel kraken",
+        "block.stove.crackle.subtitles": "Het fornuis knettert"
+      }
+    },
+    "nn_no": {
+      "remove": [
+        "farmersdelight.subtitles.cooking_pot.boil",
+        "farmersdelight.subtitles.cutting_board.knife_cut",
+        "farmersdelight.subtitles.stove.crackle",
+        "farmersdelight.subtitles.tomato.pick"
+      ],
+      "set": {
+        "block.cooking_pot.boil": "Kokegryte Kok opp",
+        "block.cooking_pot.boil.subtitles": "Cooking Pot koker",
+        "block.cutting_board.knife": "Knivkuttet",
+        "block.cutting_board.knife.subtitles": "Knivskjæringer",
+        "block.stove.crackle": "Komfyr knitrende",
+        "block.stove.crackle.subtitles": "Komfyren knitrer"
+      }
+    },
+    "no_no": {
+      "remove": [
+        "farmersdelight.subtitles.cooking_pot.boil",
+        "farmersdelight.subtitles.cutting_board.knife_cut",
+        "farmersdelight.subtitles.stove.crackle",
+        "farmersdelight.subtitles.tomato.pick"
+      ],
+      "set": {
+        "block.cooking_pot.boil": "Kokegryte Kok opp",
+        "block.cooking_pot.boil.subtitles": "Kjelen koker",
+        "block.cutting_board.knife": "Knivkuttet",
+        "block.cutting_board.knife.subtitles": "Kniven skjærer",
+        "block.stove.crackle": "Komfyr knitrende",
+        "block.stove.crackle.subtitles": "Komfyren knitrer"
+      }
+    },
+    "oc_fr": {
+      "remove": [
+        "farmersdelight.subtitles.cooking_pot.boil",
+        "farmersdelight.subtitles.cutting_board.knife_cut",
+        "farmersdelight.subtitles.stove.crackle",
+        "farmersdelight.subtitles.tomato.pick"
+      ],
+      "set": {
+        "block.cooking_pot.boil": "Bolhir en olla",
+        "block.cooking_pot.boil.subtitles": "La olla de cosina bolhís",
+        "block.cutting_board.knife": "Cotèl de cotèu",
+        "block.cutting_board.knife.subtitles": "Talhas de cotèu",
+        "block.stove.crackle": "Craquet de fornèl",
+        "block.stove.crackle.subtitles": "Lo fornèl craqueja"
+      }
+    },
+    "ovd": {
+      "remove": [
+        "farmersdelight.subtitles.cooking_pot.boil",
+        "farmersdelight.subtitles.cutting_board.knife_cut",
+        "farmersdelight.subtitles.stove.crackle",
+        "farmersdelight.subtitles.tomato.pick"
+      ],
+      "set": {
+        "block.cooking_pot.boil": "Cooking Pot Koka",
+        "block.cooking_pot.boil.subtitles": "Cooking Pot kokar",
+        "block.cutting_board.knife": "Knivsnitt",
+        "block.cutting_board.knife.subtitles": "Knivskärningar",
+        "block.stove.crackle": "Spis spraka",
+        "block.stove.crackle.subtitles": "Kaminen sprakar"
+      }
+    },
+    "pl_pl": {
+      "remove": [
+        "farmersdelight.subtitles.tomato.pick"
+      ],
+      "set": {}
+    },
+    "pt_pt": {
+      "remove": [
+        "farmersdelight.subtitles.cooking_pot.boil",
+        "farmersdelight.subtitles.cutting_board.knife_cut",
+        "farmersdelight.subtitles.stove.crackle",
+        "farmersdelight.subtitles.tomato.pick"
+      ],
+      "set": {
+        "block.cooking_pot.boil": "Ferver na panela",
+        "block.cooking_pot.boil.subtitles": "A panela ferve",
+        "block.cutting_board.knife": "Corte de faca",
+        "block.cutting_board.knife.subtitles": "A faca corta",
+        "block.stove.crackle": "Fogão estalando",
+        "block.stove.crackle.subtitles": "O fogão crepita"
+      }
+    },
+    "ro_ro": {
+      "remove": [
+        "farmersdelight.subtitles.cooking_pot.boil",
+        "farmersdelight.subtitles.cutting_board.knife_cut",
+        "farmersdelight.subtitles.stove.crackle",
+        "farmersdelight.subtitles.tomato.pick"
+      ],
+      "set": {
+        "block.cooking_pot.boil": "Oala de gătit Se fierbe",
+        "block.cooking_pot.boil.subtitles": "Oala fierbe",
+        "block.cutting_board.knife": "Cuțit tăiat",
+        "block.cutting_board.knife.subtitles": "Tăieturi de cuțit",
+        "block.stove.crackle": "Fosnetul aragazului",
+        "block.stove.crackle.subtitles": "Aragazul trosnește"
+      }
+    },
+    "rpr": {
+      "remove": [
+        "farmersdelight.subtitles.cooking_pot.boil",
+        "farmersdelight.subtitles.cutting_board.knife_cut",
+        "farmersdelight.subtitles.stove.crackle",
+        "farmersdelight.subtitles.tomato.pick"
+      ],
+      "set": {
+        "block.cooking_pot.boil": "Кулинарная кастрюля",
+        "block.cooking_pot.boil.subtitles": "Кастрюля кипит",
+        "block.cutting_board.knife": "ножевой разрез",
+        "block.cutting_board.knife.subtitles": "Ножевые порезы",
+        "block.stove.crackle": "Печной треск",
+        "block.stove.crackle.subtitles": "Печь потрескивает"
+      }
+    },
+    "ru_ru": {
+      "remove": [
+        "farmersdelight.subtitles.tomato.pick"
+      ],
+      "set": {}
+    },
+    "se_no": {
+      "remove": [
+        "farmersdelight.subtitles.cooking_pot.boil",
+        "farmersdelight.subtitles.cutting_board.knife_cut",
+        "farmersdelight.subtitles.stove.crackle",
+        "farmersdelight.subtitles.tomato.pick"
+      ],
+      "set": {
+        "block.cooking_pot.boil": "Ráhkadangáhkku",
+        "block.cooking_pot.boil.subtitles": "Ráhkadangáhkku buollá",
+        "block.cutting_board.knife": "Niibbi čuohppan",
+        "block.cutting_board.knife.subtitles": "Niibbi čuohpadeapmi",
+        "block.stove.crackle": "Stovlla časkin",
+        "block.stove.crackle.subtitles": "Stohpu čuorvu"
+      }
+    },
+    "sk_sk": {
+      "remove": [
+        "farmersdelight.subtitles.cooking_pot.boil",
+        "farmersdelight.subtitles.cutting_board.knife_cut",
+        "farmersdelight.subtitles.stove.crackle",
+        "farmersdelight.subtitles.tomato.pick"
+      ],
+      "set": {
+        "block.cooking_pot.boil": "Varenie v hrnci",
+        "block.cooking_pot.boil.subtitles": "Hrniec vrie",
+        "block.cutting_board.knife": "Rez nožom",
+        "block.cutting_board.knife.subtitles": "Nôž krája",
+        "block.stove.crackle": "Praskanie sporáka",
+        "block.stove.crackle.subtitles": "Sporák praská"
+      }
+    },
+    "sl_si": {
+      "remove": [
+        "farmersdelight.subtitles.cooking_pot.boil",
+        "farmersdelight.subtitles.cutting_board.knife_cut",
+        "farmersdelight.subtitles.stove.crackle",
+        "farmersdelight.subtitles.tomato.pick"
+      ],
+      "set": {
+        "block.cooking_pot.boil": "Lonec za kuhanje Zavre",
+        "block.cooking_pot.boil.subtitles": "Lonec za kuhanje vre",
+        "block.cutting_board.knife": "Rez z nožem",
+        "block.cutting_board.knife.subtitles": "Rezi z nožem",
+        "block.stove.crackle": "Prasketanje na štedilniku",
+        "block.stove.crackle.subtitles": "Štedilnik prasketa"
+      }
+    },
+    "so_so": {
+      "remove": [
+        "farmersdelight.subtitles.cooking_pot.boil",
+        "farmersdelight.subtitles.cutting_board.knife_cut",
+        "farmersdelight.subtitles.stove.crackle",
+        "farmersdelight.subtitles.tomato.pick"
+      ],
+      "set": {
+        "block.cooking_pot.boil": "Karkari Dheriga",
+        "block.cooking_pot.boil.subtitles": "Dheriga karinta ayaa karkaraya",
+        "block.cutting_board.knife": "Goyn Mindida",
+        "block.cutting_board.knife.subtitles": "Mindi goyn",
+        "block.stove.crackle": "Dabool oo dillaacsan",
+        "block.stove.crackle.subtitles": "Dildilaaca foornada"
+      }
+    },
+    "sq_al": {
+      "remove": [
+        "farmersdelight.subtitles.cooking_pot.boil",
+        "farmersdelight.subtitles.cutting_board.knife_cut",
+        "farmersdelight.subtitles.stove.crackle",
+        "farmersdelight.subtitles.tomato.pick"
+      ],
+      "set": {
+        "block.cooking_pot.boil": "Vlim në tenxhere gatimi",
+        "block.cooking_pot.boil.subtitles": "Tenxherja zien",
+        "block.cutting_board.knife": "Prerje me thikë",
+        "block.cutting_board.knife.subtitles": "Prerje me thikë",
+        "block.stove.crackle": "Kërcitja e sobës",
+        "block.stove.crackle.subtitles": "Kërcitjet e sobës"
+      }
+    },
+    "sr_sp": {
+      "remove": [
+        "farmersdelight.subtitles.cooking_pot.boil",
+        "farmersdelight.subtitles.cutting_board.knife_cut",
+        "farmersdelight.subtitles.stove.crackle",
+        "farmersdelight.subtitles.tomato.pick"
+      ],
+      "set": {
+        "block.cooking_pot.boil": "Лонац за кување Боил",
+        "block.cooking_pot.boil.subtitles": "Лонац кључа",
+        "block.cutting_board.knife": "Книфе Цут",
+        "block.cutting_board.knife.subtitles": "Нож сече",
+        "block.stove.crackle": "Стове Црацкле",
+        "block.stove.crackle.subtitles": "Шпорет пуцкета"
+      }
+    },
+    "sv_se": {
+      "remove": [
+        "farmersdelight.subtitles.cooking_pot.boil",
+        "farmersdelight.subtitles.cutting_board.knife_cut",
+        "farmersdelight.subtitles.stove.crackle",
+        "farmersdelight.subtitles.tomato.pick"
+      ],
+      "set": {
+        "block.cooking_pot.boil": "Cooking Pot Koka",
+        "block.cooking_pot.boil.subtitles": "Grytan kokar",
+        "block.cutting_board.knife": "Knivsnitt",
+        "block.cutting_board.knife.subtitles": "Kniven skär",
+        "block.stove.crackle": "Spis spraka",
+        "block.stove.crackle.subtitles": "Spisen sprakar"
+      }
+    },
+    "swg": {
+      "remove": [
+        "farmersdelight.subtitles.cooking_pot.boil",
+        "farmersdelight.subtitles.cutting_board.knife_cut",
+        "farmersdelight.subtitles.stove.crackle",
+        "farmersdelight.subtitles.tomato.pick"
+      ],
+      "set": {
+        "block.cooking_pot.boil": "Kopftopfkochen",
+        "block.cooking_pot.boil.subtitles": "Kochtopf kocht",
+        "block.cutting_board.knife": "Messerschnitt",
+        "block.cutting_board.knife.subtitles": "Messer schneidet",
+        "block.stove.crackle": "Herdknistern",
+        "block.stove.crackle.subtitles": "Herd knistert"
+      }
+    },
+    "sxu": {
+      "remove": [
+        "farmersdelight.subtitles.cooking_pot.boil",
+        "farmersdelight.subtitles.cutting_board.knife_cut",
+        "farmersdelight.subtitles.stove.crackle",
+        "farmersdelight.subtitles.tomato.pick"
+      ],
+      "set": {
+        "block.cooking_pot.boil": "Kochtopf kochen",
+        "block.cooking_pot.boil.subtitles": "Kochtopf kocht",
+        "block.cutting_board.knife": "Messerschnitt",
+        "block.cutting_board.knife.subtitles": "Messerschnitte",
+        "block.stove.crackle": "Knistern im Ofen",
+        "block.stove.crackle.subtitles": "Der Herd knistert"
+      }
+    },
+    "szl": {
+      "remove": [
+        "farmersdelight.subtitles.cooking_pot.boil",
+        "farmersdelight.subtitles.cutting_board.knife_cut",
+        "farmersdelight.subtitles.stove.crackle",
+        "farmersdelight.subtitles.tomato.pick"
+      ],
+      "set": {
+        "block.cooking_pot.boil": "Gotowanie w garnku",
+        "block.cooking_pot.boil.subtitles": "Garnek gotuje się",
+        "block.cutting_board.knife": "Cięcie nożem",
+        "block.cutting_board.knife.subtitles": "Cięcia nożem",
+        "block.stove.crackle": "Trzask pieca",
+        "block.stove.crackle.subtitles": "Piec trzeszczy"
+      }
+    },
+    "ta_in": {
+      "remove": [
+        "farmersdelight.subtitles.cooking_pot.boil",
+        "farmersdelight.subtitles.cutting_board.knife_cut",
+        "farmersdelight.subtitles.stove.crackle",
+        "farmersdelight.subtitles.tomato.pick"
+      ],
+      "set": {
+        "block.cooking_pot.boil": "சமையல் பானை கொதிக்க",
+        "block.cooking_pot.boil.subtitles": "சமையல் பானை கொதித்தது",
+        "block.cutting_board.knife": "கத்தி வெட்டு",
+        "block.cutting_board.knife.subtitles": "கத்தி வெட்டுக்கள்",
+        "block.stove.crackle": "ஸ்டவ் கிராக்கிள்",
+        "block.stove.crackle.subtitles": "அடுப்பு வெடிக்கிறது"
+      }
+    },
+    "th_th": {
+      "remove": [
+        "farmersdelight.subtitles.cooking_pot.boil",
+        "farmersdelight.subtitles.cutting_board.knife_cut",
+        "farmersdelight.subtitles.stove.crackle",
+        "farmersdelight.subtitles.tomato.pick"
+      ],
+      "set": {
+        "block.cooking_pot.boil": "หม้อต้ม",
+        "block.cooking_pot.boil.subtitles": "หม้อปรุงอาหารกำลังเดือด",
+        "block.cutting_board.knife": "มีดตัด",
+        "block.cutting_board.knife.subtitles": "มีดกรีด",
+        "block.stove.crackle": "เตาแคร็ก",
+        "block.stove.crackle.subtitles": "เตาแคร็ก"
+      }
+    },
+    "tl_ph": {
+      "remove": [
+        "farmersdelight.subtitles.cooking_pot.boil",
+        "farmersdelight.subtitles.cutting_board.knife_cut",
+        "farmersdelight.subtitles.stove.crackle",
+        "farmersdelight.subtitles.tomato.pick"
+      ],
+      "set": {
+        "block.cooking_pot.boil": "Pakuluan ng Palayok sa Pagluluto",
+        "block.cooking_pot.boil.subtitles": "Kumukulo ang kaldero sa pagluluto",
+        "block.cutting_board.knife": "Pinutol ng Knife",
+        "block.cutting_board.knife.subtitles": "Mga hiwa ng kutsilyo",
+        "block.stove.crackle": "Kaluskos ng Kalan",
+        "block.stove.crackle.subtitles": "Kaluskos ng kalan"
+      }
+    },
+    "tok": {
+      "remove": [
+        "farmersdelight.subtitles.cooking_pot.boil",
+        "farmersdelight.subtitles.cutting_board.knife_cut",
+        "farmersdelight.subtitles.stove.crackle",
+        "farmersdelight.subtitles.tomato.pick"
+      ],
+      "set": {
+        "block.cooking_pot.boil.subtitles": "poki seli telo li kalama",
+        "block.cutting_board.knife.subtitles": "ilo kipisi moku li kipisi",
+        "block.stove.crackle.subtitles": "supa pi seli moku li kalama"
+      }
+    },
+    "tr_tr": {
+      "remove": [
+        "farmersdelight.subtitles.cooking_pot.boil",
+        "farmersdelight.subtitles.cutting_board.knife_cut",
+        "farmersdelight.subtitles.stove.crackle",
+        "farmersdelight.subtitles.tomato.pick"
+      ],
+      "set": {
+        "block.cooking_pot.boil": "Tencerede Kaynatma",
+        "block.cooking_pot.boil.subtitles": "Pişirme kabı kaynıyor",
+        "block.cutting_board.knife": "Bıçak Kesimi",
+        "block.cutting_board.knife.subtitles": "Bıçak kesiyor",
+        "block.stove.crackle": "Soba Çatlağı",
+        "block.stove.crackle.subtitles": "Ocak çıtırdıyor"
+      }
+    },
+    "tt_ru": {
+      "remove": [
+        "farmersdelight.subtitles.cooking_pot.boil",
+        "farmersdelight.subtitles.cutting_board.knife_cut",
+        "farmersdelight.subtitles.stove.crackle",
+        "farmersdelight.subtitles.tomato.pick"
+      ],
+      "set": {
+        "block.cooking_pot.boil": "Пешерү",
+        "block.cooking_pot.boil.subtitles": "Пешерү кайната",
+        "block.cutting_board.knife": "Пычак кисү",
+        "block.cutting_board.knife.subtitles": "Пычак кисә",
+        "block.stove.crackle": "Мич ярылуы",
+        "block.stove.crackle.subtitles": "Мич ярыклары"
+      }
+    },
+    "uk_ua": {
+      "remove": [
+        "farmersdelight.subtitles.cooking_pot.boil",
+        "farmersdelight.subtitles.cutting_board.knife_cut",
+        "farmersdelight.subtitles.stove.crackle",
+        "farmersdelight.subtitles.tomato.pick"
+      ],
+      "set": {
+        "block.cooking_pot.boil": "Приготування каструлі",
+        "block.cooking_pot.boil.subtitles": "Казан кипить",
+        "block.cutting_board.knife": "Нож Cut",
+        "block.cutting_board.knife.subtitles": "Ніж ріже",
+        "block.stove.crackle": "Тріск плити",
+        "block.stove.crackle.subtitles": "Плита потріскує"
+      }
+    },
+    "val_es": {
+      "remove": [
+        "farmersdelight.subtitles.cooking_pot.boil",
+        "farmersdelight.subtitles.cutting_board.knife_cut",
+        "farmersdelight.subtitles.stove.crackle",
+        "farmersdelight.subtitles.tomato.pick"
+      ],
+      "set": {
+        "block.cooking_pot.boil": "Bullir olla",
+        "block.cooking_pot.boil.subtitles": "Bullir a l'olla",
+        "block.cutting_board.knife": "Tall de ganivet",
+        "block.cutting_board.knife.subtitles": "Talls de ganivet",
+        "block.stove.crackle": "Cruixent de l'estufa",
+        "block.stove.crackle.subtitles": "L'estufa crepita"
+      }
+    },
+    "vec_it": {
+      "remove": [
+        "farmersdelight.subtitles.cooking_pot.boil",
+        "farmersdelight.subtitles.cutting_board.knife_cut",
+        "farmersdelight.subtitles.stove.crackle",
+        "farmersdelight.subtitles.tomato.pick"
+      ],
+      "set": {
+        "block.cooking_pot.boil": "Bollire la pentola",
+        "block.cooking_pot.boil.subtitles": "La pentola bolle",
+        "block.cutting_board.knife": "Taglio a coltello",
+        "block.cutting_board.knife.subtitles": "Tagli di coltello",
+        "block.stove.crackle": "Crepitio della stufa",
+        "block.stove.crackle.subtitles": "La stufa crepita"
+      }
+    },
+    "vi_vn": {
+      "remove": [
+        "farmersdelight.subtitles.cooking_pot.boil",
+        "farmersdelight.subtitles.cutting_board.knife_cut",
+        "farmersdelight.subtitles.stove.crackle",
+        "farmersdelight.subtitles.tomato.pick"
+      ],
+      "set": {
+        "block.cooking_pot.boil": "Đun sôi nồi nấu",
+        "block.cooking_pot.boil.subtitles": "Nồi nấu sôi",
+        "block.cutting_board.knife": "Cắt dao",
+        "block.cutting_board.knife.subtitles": "Cắt bằng dao",
+        "block.stove.crackle": "Bếp kêu lách tách",
+        "block.stove.crackle.subtitles": "Bếp kêu lách tách"
+      }
+    },
+    "yi_de": {
+      "remove": [
+        "farmersdelight.subtitles.cooking_pot.boil",
+        "farmersdelight.subtitles.cutting_board.knife_cut",
+        "farmersdelight.subtitles.stove.crackle",
+        "farmersdelight.subtitles.tomato.pick"
+      ],
+      "set": {
+        "block.cooking_pot.boil": "קוקינג פּאָט קאָכן",
+        "block.cooking_pot.boil.subtitles": "קוקינג פּאָט בוילז",
+        "block.cutting_board.knife": "מעסער קאַט",
+        "block.cutting_board.knife.subtitles": "מעסער קאַץ",
+        "block.stove.crackle": "הרובע קראַקקלע",
+        "block.stove.crackle.subtitles": "הרובע קראַקאַלז"
+      }
+    },
+    "yo_ng": {
+      "remove": [
+        "farmersdelight.subtitles.cooking_pot.boil",
+        "farmersdelight.subtitles.cutting_board.knife_cut",
+        "farmersdelight.subtitles.stove.crackle",
+        "farmersdelight.subtitles.tomato.pick"
+      ],
+      "set": {
+        "block.cooking_pot.boil": "Sise ikoko sise",
+        "block.cooking_pot.boil.subtitles": "Sise Ikoko õwo",
+        "block.cutting_board.knife": "Ọbẹ Ge",
+        "block.cutting_board.knife.subtitles": "Awọn gige ọbẹ",
+        "block.stove.crackle": "adiro Crackle",
+        "block.stove.crackle.subtitles": "adiro crackles"
+      }
+    },
+    "zh_cn": {
+      "remove": [
+        "farmersdelight.subtitles.tomato.pick"
+      ],
+      "set": {}
+    },
+    "zh_hk": {
+      "remove": [
+        "farmersdelight.subtitles.cooking_pot.boil",
+        "farmersdelight.subtitles.cutting_board.knife_cut",
+        "farmersdelight.subtitles.stove.crackle",
+        "farmersdelight.subtitles.tomato.pick"
+      ],
+      "set": {
+        "block.cooking_pot.boil": "煮鍋煮沸",
+        "block.cooking_pot.boil.subtitles": "煮鍋沸騰",
+        "block.cutting_board.knife": "刀切",
+        "block.cutting_board.knife.subtitles": "刀切割",
+        "block.stove.crackle": "爐子爆裂聲",
+        "block.stove.crackle.subtitles": "爐灶劈啪作響"
+      }
+    },
+    "zh_tw": {
+      "remove": [
+        "farmersdelight.subtitles.tomato.pick"
+      ],
+      "set": {
+        "block.farmersdelight.cabbages": "高麗菜",
+        "block.farmersdelight.onions": "洋蔥",
+        "block.farmersdelight.rice_crop": "稻穗",
+        "block.farmersdelight.rice_upper_crop": "稻穗",
+        "block.farmersdelight.shepherds_pie_block": "牧羊人派",
+        "block.farmersdelight.tomatoes": "番茄",
+        "effect.farmersdelight.comfort.0.desc": "使您免受飢餓,緩慢和虛弱的困擾.",
+        "effect.farmersdelight.nourished.0.desc": "讓飽足感停止自然流失,除非回血.",
+        "item.farmersdelight.cabbage_rolls": "高麗菜捲",
+        "item.farmersdelight.cooked_mutton_chops": "烤羊排",
+        "item.farmersdelight.mutton_chops": "生羊排",
+        "item.farmersdelight.mutton_wrap": "羊肉捲",
+        "item.farmersdelight.noodle_soup": "湯麵"
+      }
+    }
+  },
+  "upstream_file": {
+    "display": "Farmer's Delight 0.4.1 - 1.16.3+",
+    "downloads": 844813,
+    "filesize": 1204195,
+    "id": 3272000,
+    "name": "FarmersDelight-1.16.3-0.4.1.jar",
+    "type": "beta",
+    "uploaded_at": "2021-04-11T02:49:15.337Z",
+    "url": "https://www.curseforge.com/minecraft/mc-mods/farmers-delight/files/3272000",
+    "version": "1.16.3",
+    "versions": [
+      "1.16.3",
+      "1.16.5",
+      "Forge",
+      "1.16.4"
+    ]
+  },
+  "upstream_sha256": "5deca73ba731f31e40f18986ae7fc29f6c4470ddccecf3653225cdaa6616d999"
+}
