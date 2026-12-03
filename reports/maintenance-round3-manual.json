@@ -54,6 +54,10 @@
       "Native linguistic review and untranslated specialist strings pending",
       "Sound device unavailable in test environment",
       "No visual verification of the new Frisian labels in this run"
-    ]
+    ],
+    "curseforge_project_id": 1847899,
+    "curseforge_status": "under review",
+    "upload_filename": "farmersdelight-localization-0.1.0-1.21.1-neoforge.jar",
+    "curseforge_dependency_relation": "pending"
   }
 }

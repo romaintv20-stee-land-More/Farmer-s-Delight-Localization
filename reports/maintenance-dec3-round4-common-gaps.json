@@ -1,0 +1,35 @@
+{
+  "1.18.2": {
+    "added": 4,
+    "remaining_non_specialist": {},
+    "specialist_missing": 1034,
+    "candidate": "fd-release-qa-round4\\1.18.2\\farmersdelight-localization-0.1.0+1.18.2-forge.jar",
+    "sha256": "05836a2563d391367c23414694338cb7d374c77a72dd77a2c59a5f8d1a206299",
+    "status": "local candidate; runtime pending"
+  },
+  "1.19.2": {
+    "added": 108,
+    "remaining_non_specialist": {},
+    "specialist_missing": 1069,
+    "candidate": "fd-release-qa-round4\\1.19.2\\farmersdelight-localization-0.1.0+1.19.2-forge.jar",
+    "sha256": "84f6d5f995eba6cebcc943823f656a79c5383eae06fca55108b8274b840d5a60",
+    "status": "local candidate; runtime pending",
+    "linguistic_notes": "Regional locales brb, esan, fra_de, ksh, li_li, lmo, ovd, rpr, sxu and vec_it retain inherited standard-language fallbacks; dialect review pending. Other new translations are drafts, not native-reviewed."
+  },
+  "1.20.1": {
+    "added": 5,
+    "remaining_non_specialist": {},
+    "specialist_missing": 5282,
+    "candidate": "fd-release-qa-round4\\1.20.1\\farmersdelight-localization-0.1.0+1.20.1-forge.jar",
+    "sha256": "97b948c92187c020d2efb9ef791fa4822608826748f54c5e0a7095dd8e12419c",
+    "status": "local candidate; runtime pending"
+  },
+  "1.21.1": {
+    "added": 5,
+    "remaining_non_specialist": {},
+    "specialist_missing": 5936,
+    "candidate": null,
+    "sha256": null,
+    "status": "queued for next release; submitted jar untouched"
+  }
+}
